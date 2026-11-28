@@ -9,10 +9,10 @@ I will start easy and I will try to make each subsequent project more complex th
 * **Python**
     + [German Credit Data](#project-1-german-credit-data)
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning) 
-    + [Iranian Transactions (Data Analysis)](#project-3-iranian-transactions-data-analysis) (coming soon)
+    + [Iranian Transactions (EDA)](#project-3-iranian-transactions-eda) (coming soon)
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + [Iranian Transactions (Data Analysis)](#project-3-iranian-transactions-data-analysis) (coming soon)
+    + [Iranian Transactions (EDA)](#project-3-iranian-transactions-eda) (coming soon)
 * **Tableau**
     + German Credit Data
     + Iranian Transactions
@@ -70,7 +70,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 3: Iranian Transactions (Data Analysis)
+## Project 3: Iranian Transactions (EDA)
 
 **Code:**
 
