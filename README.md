@@ -85,3 +85,35 @@ I will start easy and I will try to make each subsequent project more complex th
 **Project Statistics:**
 
 **More about the Project:**
+
+---
+
+## Project 4: German Credit Data (Visualizations)
+
+**Description:**
+
+**Skills:** data visualization
+
+**Technology:** Tableau, Power-BI
+
+**Results:**
+
+**Project Statistics:**
+
+**More about the Project:**
+
+---
+
+## Project 5: Iranian Transactions (Visualizations)
+
+**Description:**
+
+**Skills:** data visualization
+
+**Technology:** Tableau, Power-BI
+
+**Results:**
+
+**Project Statistics:**
+
+**More about the Project:**
