@@ -17,8 +17,8 @@ I will start easy and I will try to make each subsequent project more complex th
     + German Credit Data
     + Iranian Transactions
 * **Power-BI**
-    + ...
-    + ...
+    + German Credit Data
+    + Iranian Transactions
 
 --- 
 
