@@ -76,9 +76,9 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Description:**
 
-**Skills:** data analysis, data visualization
+**Skills:** explorative data analysis (EDA)
 
-**Technology:** Python, Pandas, Numpy, Matplotlib, Scipy
+**Technology:** MySQL, Python (Pandas)
 
 **Results:**
 
