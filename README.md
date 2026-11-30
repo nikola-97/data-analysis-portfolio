@@ -13,10 +13,10 @@ I will start easy and I will try to make each subsequent project more complex th
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
     + [Iranian Transactions (EDA)](#project-3-iranian-transactions-eda) (coming soon)
-* **Tableau**
+* **Power-BI**
     + German Credit Data
     + Iranian Transactions
-* **Power-BI**
+* **Tableau**
     + German Credit Data
     + Iranian Transactions
 
