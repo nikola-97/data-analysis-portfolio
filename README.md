@@ -9,10 +9,10 @@ I will start easy and I will try to make each subsequent project more complex th
 * **Python**
     + [German Credit Data](#project-1-german-credit-data)
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning) 
-    + [Iranian Transactions (EDA)](#project-3-iranian-transactions-eda) (coming soon)
+    + 
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + [Iranian Transactions (EDA)](#project-3-iranian-transactions-eda) (coming soon)
+    + 
 * **Power-BI**
     + German Credit Data
     + Iranian Transactions
@@ -70,25 +70,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 3: Iranian Transactions (EDA)
-
-**Code:**
-
-**Description:**
-
-**Skills:** explorative data analysis (EDA)
-
-**Technology:** MySQL, Python (Pandas)
-
-**Results:**
-
-**Project Statistics:**
-
-**More about the Project:**
-
----
-
-## Project 4: German Credit Data (Visualizations)
+## Project 3: German Credit Data (Visualizations)
 
 **Description:**
 
@@ -104,7 +86,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 5: Iranian Transactions (Visualizations)
+## Project 4: Iranian Transactions (Visualizations)
 
 **Description:**
 
