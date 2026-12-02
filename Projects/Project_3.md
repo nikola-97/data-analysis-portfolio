@@ -37,9 +37,11 @@
 <img width="902" height="508" alt="image" src="https://github.com/user-attachments/assets/f679ceac-a1de-4ed7-9615-527df2524c35" />
 
 
-### Diagramms
+### Average Credit Amount (in DM)
 
-...
+
+<img width="704" height="441" alt="image" src="https://github.com/user-attachments/assets/d821b017-e217-4ba2-94c0-9733af302ab7" />
+
 
 ---
 
