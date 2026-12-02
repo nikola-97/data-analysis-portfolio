@@ -76,6 +76,9 @@
 
 ...
 
+<img width="735" height="383" alt="image" src="https://github.com/user-attachments/assets/809a6016-61c0-4602-9474-10ce93f5cf65" />
+
+### Average Loan Duration (in months) divided into Housing and Credit Risk
 
 ---
 
