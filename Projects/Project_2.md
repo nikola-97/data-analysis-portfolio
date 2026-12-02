@@ -27,13 +27,13 @@
 1. **Source:** Kaggle, [Iranian Transactions](https://www.kaggle.com/datasets/hosseinbadrnezhad/dirty-iranian-transactions-dataset)
 2. **Cleaning:** As already mentioned, this dataset was made purposely "unclean" in order to simulate a real-world data cleaning process, which contains the following steps:
    1. Standardization issues (MasterCard vs Master Card, succeed vs success, teh@n vs Tehran)
-   2. (NULL values)
+   2. NULL values
    3. Duplicate transactions
    4. Non-unique ID field
    5. (Extreme outliers)
    6. (Negative transaction values)
 
-**Notice:** The points in parentheses are discussed in Project 3.
+**Notice:** The points in parentheses are specific to the context due to the value of the Iranian Rial currency.
 
 
 ### Data Model & Schema
