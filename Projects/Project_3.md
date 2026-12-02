@@ -46,6 +46,13 @@
 
 <img width="712" height="342" alt="image" src="https://github.com/user-attachments/assets/8be4dd06-3334-4ed0-9c29-30182900924a" />
 
+### Savings and Average Credit Amount (in DM)
+
+<img width="739" height="384" alt="image" src="https://github.com/user-attachments/assets/d006fa45-f909-4247-a868-eca8546e9932" />
+
+...
+
+
 ---
 
 ## 3. Tableau: Diagramms & Comments
