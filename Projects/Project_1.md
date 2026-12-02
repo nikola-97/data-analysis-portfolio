@@ -206,9 +206,11 @@ Although the predicted probabilities differ between the two model specifications
 
 ## 7. Key Insights
 
-**Insight 1: Financial factors are stronger indicators for credit risk assessment.**
+**Insight 1:** Financial factors are stronger indicators for credit risk assessment.
 
-**Insight 2: Shifting classification tresholds supports the decision-making under uncertainty.**
+**Insight 2:** Shifting classification tresholds supports the decision-making under uncertainty.
+
+**Further Insights:** See [Project 3]()
 
 ---
 
