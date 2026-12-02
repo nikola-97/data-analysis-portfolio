@@ -34,7 +34,8 @@
 
 ### Dashboard Overview
 
-...
+<img width="902" height="508" alt="image" src="https://github.com/user-attachments/assets/f679ceac-a1de-4ed7-9615-527df2524c35" />
+
 
 ### Diagramms
 
