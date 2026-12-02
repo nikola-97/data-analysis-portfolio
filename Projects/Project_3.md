@@ -46,9 +46,13 @@
 
 <img width="712" height="342" alt="image" src="https://github.com/user-attachments/assets/8be4dd06-3334-4ed0-9c29-30182900924a" />
 
-### Savings and Average Credit Amount (in DM)
+### Relationship of Savings, Credit Risk and Installment Rate among Age Groups
 
 <img width="739" height="384" alt="image" src="https://github.com/user-attachments/assets/d006fa45-f909-4247-a868-eca8546e9932" />
+
+...
+
+<img width="738" height="392" alt="image" src="https://github.com/user-attachments/assets/0907d64f-cb96-4106-bbdc-65271171f065" />
 
 ...
 
