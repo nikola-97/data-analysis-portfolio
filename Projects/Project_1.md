@@ -210,7 +210,7 @@ Although the predicted probabilities differ between the two model specifications
 
 **Insight 2:** Shifting classification tresholds supports the decision-making under uncertainty.
 
-**Further Insights:** See [Project 3]()
+**Further Insights:** See [Project 3](Projects/Project_3.md)
 
 ---
 
