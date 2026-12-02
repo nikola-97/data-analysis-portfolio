@@ -1,8 +1,9 @@
 ## Project Overview
 
-**Context:** 
+**Context:** The main objective of this project is to visualize the relationships among savings, credit amount, credit duration, credit risk, installment rate, investment purposes, and selected demographic characteristics of borrowers. 
 
-**Outcome:** 
+**Outcome:** The findings demonstrate that effective data visualization helps clarify patterns and relationships within the dataset, thereby supporting more accurate assessments and informed decision-making.
+
 
 ## Table of Contents
 
