@@ -80,6 +80,10 @@
 
 ### Average Loan Duration (in months) divided into Housing and Credit Risk
 
+<img width="542" height="311" alt="image" src="https://github.com/user-attachments/assets/d9844aff-17c1-4070-9504-7a3fbb61528f" />
+
+...
+
 ---
 
 ## 3. Tableau: Diagramms & Comments
