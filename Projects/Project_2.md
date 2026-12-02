@@ -33,7 +33,7 @@
    5. (Extreme outliers)
    6. (Negative transaction values)
 
-**Notice:** The points in parentheses are specific to the context due to the value of the Iranian Rial currency.
+**Notice:** The points in parentheses are specific to the context due to the value of the Iranian Rial currency. Extreme outliers and negative transaction values therefore are not subjects of the data cleaning process.
 
 
 ### Data Model & Schema
