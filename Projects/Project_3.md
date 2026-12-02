@@ -50,3 +50,27 @@
 
 ## 4. Mistakes & Future Enhancements
 
+### Mistakes
+| Power BI | Tableau |
+|-----|--------|
+|  |  |
+|  |  |
+
+### Enhancements
+| Power BI | Tableau |
+|-----|--------|
+|  |  |
+
+---
+
+## 5. Author
+
+**Nikola Richev**
+
+Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
+
+- 🔗 You can find me on [LinkedIn](www.linkedin.com/in/nikola-richev-1347a6443)
+
+---
+
+*Last updated: 02.12.2026*
