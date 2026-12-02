@@ -121,4 +121,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 19.11.2026*
+*Last updated: 02.12.2026*
