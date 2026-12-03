@@ -29,6 +29,7 @@
 1. **Source:** Kaggle, [German Credit Data](https://www.kaggle.com/datasets/jumpingdino/german-credit-dataset)
 2. **Data Transformation with PowerQuery:**
 3. **Dividing the Age column into Age Groups:**
+4. **Manipulating the dataset:**
 
 ---
 
@@ -66,12 +67,12 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ## 4. Key Insights
 
-The influence of additional factors significantly weakens the causal link between having savings and being classified as low-risk. In Project 1, we observed a forecast indicating a probability of over 80% that individuals who have taken out a loan — despite having no savings — would be classified as low-risk. These observations prompted a more in-depth analysis of the relationships between various financial and demographic factors and banking data regarding loans. Visually, the findings reveal several counterintuitive patterns—outcomes that deviate from standard banking theory:
+The influence of additional factors significantly weakens the causal link between having savings and being classified as low-risk. In Project 1, we observed a forecast indicating a probability of over 80% that individuals who have taken out a loan — despite having no savings — would be classified as low-risk. These observations prompted a more in-depth analysis of the relationships between various financial and demographic factors and banking data regarding loans. Visually, the findings reveal several counterintuitive patterns — outcomes that deviate not only from standard banking theory, but from common behavioural patterns:
 [Examples]
 
 These results point to a single conclusion: it is highly likely that there has been a **misclassification** between the high-risk and low-risk categories: [examples in this context]
 
-These insights were largely brought to light through the visual presentation of the dataset, underscoring the importance of visualization in statistical analysis. Furthermore, these findings provide a rationale for analyzing data from the finance and banking sector concerning the characteristics associated with different risk levels among borrowers.
+These insights were largely brought to light through the visual presentation of the dataset, underscoring the importance of visualization in statistical analysis. Furthermore, these findings provide a rationale for analyzing data from the finance and banking sector concerning the characterization of different risk levels among borrowers.
 
 ---
 
@@ -100,4 +101,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 02.12.2026*
+*Last updated: 03.12.2026*
