@@ -10,8 +10,9 @@
 1. [General Information](#1-general-information)
 2. [Power BI: Diagramms & Comments](#2-power-bi-diagramms--comments)
 3. [Tableau: Diagramms & Comments](#3-tableau-diagramms--comments)
-4. [Mistakes & Future Enhancements](#4-mistakes--future-enhancements)
-5. [Author](#5-author)
+4. [Key Insights](#4-key-insights)
+5. [Mistakes & Future Enhancements](#5-mistakes--future-enhancements)
+6. [Author](#6-author)
 ---
 
 ## 1. General Information
@@ -63,7 +64,18 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ---
 
-## 4. Mistakes & Future Enhancements
+## 4. Key Insights
+
+The influence of additional factors significantly weakens the causal link between having savings and being classified as low-risk. In Project 1, we observed a forecast indicating a probability of over 80% that individuals who have taken out a loan — despite having no savings — would be classified as low-risk. These observations prompted a more in-depth analysis of the relationships between various financial and demographic factors and banking data regarding loans. Visually, the findings reveal several counterintuitive patterns—outcomes that deviate from standard banking theory:
+[Examples]
+
+These results point to a single conclusion: it is highly likely that there has been a **misclassification** between the high-risk and low-risk categories: [examples in this context]
+
+These insights were largely brought to light through the visual presentation of the dataset, underscoring the importance of visualization in statistical analysis. Furthermore, these findings provide a rationale for analyzing data from the finance and banking sector concerning the characteristics associated with different risk levels among borrowers.
+
+---
+
+## 5. Mistakes & Future Enhancements
 
 ### Mistakes
 | Power BI | Tableau |
@@ -78,7 +90,7 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ---
 
-## 5. Author
+## 6. Author
 
 **Nikola Richev**
 
