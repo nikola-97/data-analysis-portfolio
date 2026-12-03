@@ -49,7 +49,7 @@
 
 ### Relationship of Savings, Credit Risk and Installment Rate among Age Groups
 
-
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. This suggests that larger credit amounts may be associated with increased credit risk independent of age.
 
 ### Average Loan Duration (in months) divided into Housing and Credit Risk
 
