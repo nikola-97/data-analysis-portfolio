@@ -212,7 +212,7 @@ Nevertheless, both diagramms signal a possible misspesification of credit risk c
 
 **Insight 2:** Shifting classification tresholds supports the decision-making under uncertainty.
 
-**Further Insights:** See [Project 3](Projects/Project_3.md)
+**Further Insights:** See [Project 3](Projects/Project_3.md/Contents)
 
 ---
 
