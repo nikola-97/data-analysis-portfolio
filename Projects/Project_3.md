@@ -47,7 +47,12 @@
 
 2.2
 
-...
+The Y-axis displays the average credit amount of borrowers while the X-axis represents the age groupings. Each bar demonstrates the investment purposes for the given age group. Especially when analyzing consumer behavior, this bar chart helps to understand which are the purposes of loan investment. In the context of banking management, one could derive important information about loan demand and investment preferences across age groups. 
+
+Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
+
+Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
+Diagramm 2.3 below demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
 
 <img width="767" height="353" alt="image" src="https://github.com/user-attachments/assets/fdaf9f03-4c25-4f5e-9714-37e1bcc375ad" />
 
