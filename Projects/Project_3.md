@@ -67,8 +67,7 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ## 4. Key Insights
 
-The influence of additional factors significantly weakens the causal link between having savings and being classified as low-risk. In Project 1, we observed a forecast indicating a probability of over 80% that individuals who have taken out a loan — despite having no savings — would be classified as low-risk. These observations prompted a more in-depth analysis of the relationships between various financial and demographic factors and banking data regarding loans. Visually, the findings reveal several counterintuitive patterns — outcomes that deviate not only from standard banking theory, but from common behavioural patterns:
-[Examples]
+
 
 These results point to a single conclusion: it is highly likely that there has been a **misclassification** between the high-risk and low-risk categories: [examples in this context]
 
