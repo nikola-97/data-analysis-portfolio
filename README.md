@@ -36,11 +36,9 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Results:** The odds-ratio analysis indicates that financial characteristics provide stronger information about creditworthiness than demographic characteristics. Higher savings categories exhibit substantially elevated odds of belonging to the low-risk credit group relative to the reference category. In contrast, occupational categories remain close to the no-effect threshold (Odds Ratio = 1), suggesting limited predictive value after controlling for other variables. Several loan-purpose categories display meaningful positive effects, although some estimates are accompanied by wide confidence intervals, indicating greater uncertainty.
 
-**Project Statistics:**
-* Duration:
-  + dataset analysis and visualization: 13,5 hours (26.10.26 - 29.10.26)
-  + interpretation and structural organization on GitHub: ~ 12 hours (30.10., 02.11.26 - 05.11.26)
-* Dataset Complexity: low
+**Project Duration:**
+* dataset analysis and visualization: 13,5 hours (26.10.26 - 29.10.26)
+* interpretation: ~ 6 hours (30.10., 02.11.26 - 05.11.26)
 
 **More about the Project:** [Project 1](Projects/Project_1.md)
 
@@ -60,11 +58,9 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Results:** Successfully identified and corrected all major data quality issues using SQL and Python. The final dataset was standardized, free of duplicate records, contained unique identifiers, and was prepared for reliable analysis.
 
-**Project Statistics:**
-* Duration:
-  + SQL: 4 hours (15.11.2026)
-  + Python: 2 hours (19.11.2026)
-* Dataset Complexity: beginner-advanced
+**Project Duration:**
+  * SQL: 4 hours (15.11.2026)
+  * Python: 2 hours (19.11.2026)
 
 **More about the Project:** [Project 2](Projects/Project_2.md)
 
@@ -76,13 +72,15 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Skills:** data visualization
 
-**Technology:** Tableau, Power-BI
+**Technology:** Power-BI, Tableau
 
 **Results:**
 
-**Project Statistics:**
+**Project Duration:**
+  * Power BI: 3 hours (04.12.2026)
+  * Tableau:
 
-**More about the Project:**
+**More about the Project:** [Project 3](Projects/Project_3.md)
 
 ---
 
