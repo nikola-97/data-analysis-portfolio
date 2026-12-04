@@ -11,7 +11,7 @@
 2. [Power BI: Diagramms & Comments](#2-power-bi-diagramms--comments)
 3. [Tableau: Diagramms & Comments](#3-tableau-diagramms--comments)
 4. [Key Insights](#4-key-insights)
-5. [Mistakes & Future Enhancements](#5-mistakes--future-enhancements)
+5. [Limitations & Future Enhancements](#5-limitations--future-enhancements)
 6. [Author](#6-author)
 ---
 
@@ -49,7 +49,7 @@
 
 The Y-axis displays the average credit amount of borrowers while the X-axis represents the age groupings. Each bar demonstrates the investment purposes for the given age group. Especially when analyzing consumer behavior, this bar chart helps to understand which are the purposes of loan investment. In the context of banking management, one could derive important information about loan demand and investment preferences across age groups. 
 
-Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
+Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
 
 Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
 Diagramm 2.3 below demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
@@ -96,18 +96,14 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ---
 
-## 5. Mistakes & Future Enhancements
+## 5. Limitations & Future Enhancements
 
-### Mistakes
-| Power BI | Tableau |
-|-----|--------|
-|  |  |
-|  |  |
+### Limitations
+
 
 ### Enhancements
-| Power BI | Tableau |
-|-----|--------|
-|  |  |
+
+Future Enhancements could manipulate/correct the dataset in terms of credit risk classification. 
 
 ---
 
@@ -121,4 +117,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 03.12.2026*
+*Last updated: 04.12.2026*
