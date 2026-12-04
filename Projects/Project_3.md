@@ -68,11 +68,6 @@ Within the same age group, borrowers classified as high risk generally have high
 ## 4. Key Insights
 
 
-
-These results point to a single conclusion: it is highly likely that there has been a **misclassification** between the high-risk and low-risk categories: [examples in this context]
-
-These insights were largely brought to light through the visual presentation of the dataset, underscoring the importance of visualization in statistical analysis. Furthermore, these findings provide a rationale for analyzing data from the finance and banking sector concerning the characterization of different risk levels among borrowers.
-
 ---
 
 ## 5. Mistakes & Future Enhancements
