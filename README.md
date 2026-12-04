@@ -68,7 +68,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ## Project 3: German Credit Data (Visualizations)
 
-**Description:**
+**Description:** The influence of additional factors weakens the causal link between having savings and being classified as low-risk. In Project 1, a forecast indicated that individuals who have taken out a loan — despite having no savings — would be classified as low-risk with a probability of over 75% to 80%. These observations prompted a more in-depth analysis of the relationships between various financial and demographic factors and banking information regarding loans. Visually, the findings reveal several counterintuitive patterns — outcomes that deviate not only from standard banking theory but also from common behavioural patterns. 
 
 **Skills:** data visualization
 
