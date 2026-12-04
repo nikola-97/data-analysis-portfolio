@@ -37,25 +37,45 @@
 
 ### Dashboard Overview
 
+<img width="764" height="431" alt="image" src="https://github.com/user-attachments/assets/62c0de72-dd7e-4901-82a7-2223dc07974c" />
 
-
+2.1
 
 ### Average Credit Amount (in DM)
 
+<img width="692" height="422" alt="image" src="https://github.com/user-attachments/assets/8521f76b-d3a2-4d55-87e1-67c29e54c42a" />
 
-
+2.2
 
 ...
 
+<img width="767" height="353" alt="image" src="https://github.com/user-attachments/assets/fdaf9f03-4c25-4f5e-9714-37e1bcc375ad" />
 
+2.3
 
-### Relationship of Savings, Credit Risk and Installment Rate among Age Groups
+...
 
-Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. This suggests that larger credit amounts may be associated with increased credit risk independent of age.
+### Relationship of Savings, Credit Risk, Loan Duration and Credit History across Age Groups
 
-### Average Loan Duration (in months) divided into Housing and Credit Risk
+<img width="499" height="323" alt="image" src="https://github.com/user-attachments/assets/59eb5cd8-d9ca-42c6-a657-92dea0cdfdb4" />
 
+2.4 
 
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagramm in 2.4 changes to:
+
+### Average Loan Duration (in months) 
+
+<img width="459" height="324" alt="image" src="https://github.com/user-attachments/assets/5cd70791-a2d4-4689-b1c1-76c784520230" />
+
+2.5
+
+...
+
+<img width="336" height="257" alt="image" src="https://github.com/user-attachments/assets/eba36d84-8643-482e-b0a7-25375752af27" />
+
+2.6
+
+...
 
 ---
 
@@ -67,6 +87,7 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ## 4. Key Insights
 
+...
 
 ---
 
