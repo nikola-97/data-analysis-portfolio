@@ -92,9 +92,22 @@ Diagram 2.3 (below) demonstrates to what extent average credit amount differs ac
 
 <img width="499" height="323" alt="image" src="https://github.com/user-attachments/assets/59eb5cd8-d9ca-42c6-a657-92dea0cdfdb4" />
 
-2.4 
+2.4.1 
 
-Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram in 2.4 changes to:
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram in 2.4.1 changes to:
+
+<img width="721" height="404" alt="image" src="https://github.com/user-attachments/assets/363f0c40-4640-46c9-a3e8-15d9c3f26898" />
+
+<img width="718" height="397" alt="image" src="https://github.com/user-attachments/assets/bab0a089-5f26-402f-9e8e-b52f79103183" />
+
+<img width="719" height="405" alt="image" src="https://github.com/user-attachments/assets/4a34d198-5a72-4b0e-811f-f6f7ccb75adf" />
+
+Borrowers aged 30-39:
+
+<img width="722" height="404" alt="image" src="https://github.com/user-attachments/assets/22ce8f3f-28d3-4ba6-8768-9db4410a27e3" />
+
+<img width="721" height="400" alt="image" src="https://github.com/user-attachments/assets/4439a85b-1bb5-429f-a20b-e0ece594abfe" />
+
 
 ### Average Loan Duration (in months) 
 
