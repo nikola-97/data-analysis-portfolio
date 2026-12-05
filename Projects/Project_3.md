@@ -80,7 +80,7 @@ The Y-axis displays the average credit amount of borrowers while the X-axis repr
 Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
 
 Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
-Diagramm 2.3 below demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
+Diagramm 2.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
 
 <img width="767" height="353" alt="image" src="https://github.com/user-attachments/assets/fdaf9f03-4c25-4f5e-9714-37e1bcc375ad" />
 
@@ -102,7 +102,7 @@ Within the same age group, borrowers classified as high risk generally have high
 
 2.5
 
-...
+Figure 2.5 presents the average loan duration by age group. The value shown in the center of the donut chart (20.9 months) indicates the overall mean loan duration across all age groups.
 
 <img width="336" height="257" alt="image" src="https://github.com/user-attachments/assets/eba36d84-8643-482e-b0a7-25375752af27" />
 
