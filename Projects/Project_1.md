@@ -202,7 +202,7 @@ Left: reg_dem | Right: reg_fin
 
 Although the predicted probabilities differ between the two model specifications, both models indicate a positive relationship between savings and creditworthiness. Customers with higher savings balances consistently exhibit a greater probability of belonging to the low-risk credit group. The stronger effect observed in the financial model suggests that savings contribute particularly valuable information when considered alongside other indicators of financial behavior. 
 
-Nevertheless, both diagramms signal a possible misspesification of credit risk classification as borrowers without savings have over 75% to 80% chance to be ordered among the low-risk debtors. Further investigations of this problem are shown in [Project 3](Project_3.md).
+Nevertheless, both diagramms signal a possible misspesification of credit risk classification as borrowers without savings have over 75% to 80% chance to be ordered among the low-risk debtors. Further investigations of this problem are shown in Project 3.
 
 ---
 
@@ -212,7 +212,7 @@ Nevertheless, both diagramms signal a possible misspesification of credit risk c
 
 **Insight 2:** Shifting classification tresholds supports the decision-making under uncertainty.
 
-**Further Insights:** See Project 3.
+**Further Insights:** See [Project 3](Project_3.md).
 
 ---
 
