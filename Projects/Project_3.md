@@ -9,8 +9,8 @@
 
 1. [General Information](#1-general-information)
 2. [Columns' Definitions](#2-columns-definitions)
-3. [Power BI: Diagramms & Comments](#3-power-bi-diagramms--comments)
-4. [Tableau: Diagramms & Comments](#4-tableau-diagramms--comments)
+3. [Power BI: Diagrams & Comments](#3-power-bi-diagrams--comments)
+4. [Tableau: Diagrams & Comments](#4-tableau-diagrams--comments)
 5. [Key Insights](#5-key-insights)
 6. [Limitations & Future Enhancements](#6-limitations--future-enhancements)
 7. [Author](#7-author)
@@ -61,7 +61,7 @@
 
 ---
 
-## 3. Power BI: Diagramms & Comments
+## 3. Power BI: Diagrams & Comments
 
 ### Dashboard Overview
 
@@ -80,7 +80,7 @@ The Y-axis displays the average credit amount of borrowers while the X-axis repr
 Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
 
 Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
-Diagramm 2.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
+Diagram 2.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
 
 <img width="767" height="353" alt="image" src="https://github.com/user-attachments/assets/fdaf9f03-4c25-4f5e-9714-37e1bcc375ad" />
 
@@ -94,7 +94,7 @@ Diagramm 2.3 (below) demonstrates to what extent average credit amount differs a
 
 2.4 
 
-Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagramm in 2.4 changes to:
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram in 2.4 changes to:
 
 ### Average Loan Duration (in months) 
 
@@ -108,11 +108,11 @@ Figure 2.5 presents the average loan duration by age group. The value shown in t
 
 2.6
 
-...
+The tree map (2.6) depicts the average loan duration by housing status and credit risk. Although it is not very informative on its own, together with the other diagrams it provides an additional representation of credit risk.
 
 ---
 
-## 4. Tableau: Diagramms & Comments
+## 4. Tableau: Diagrams & Comments
 
 ...
 
