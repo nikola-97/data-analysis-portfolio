@@ -8,11 +8,12 @@
 ## Table of Contents
 
 1. [General Information](#1-general-information)
-2. [Power BI: Diagramms & Comments](#2-power-bi-diagramms--comments)
-3. [Tableau: Diagramms & Comments](#3-tableau-diagramms--comments)
-4. [Key Insights](#4-key-insights)
-5. [Limitations & Future Enhancements](#5-limitations--future-enhancements)
-6. [Author](#6-author)
+2. [Columns' Definitions](#2-columns-definitions)
+3. [Power BI: Diagramms & Comments](#3-power-bi-diagramms--comments)
+4. [Tableau: Diagramms & Comments](#4-tableau-diagramms--comments)
+5. [Key Insights](#5-key-insights)
+6. [Limitations & Future Enhancements](#6-limitations--future-enhancements)
+7. [Author](#7-author)
 ---
 
 ## 1. General Information
@@ -33,7 +34,34 @@
 
 ---
 
-## 2. Power BI: Diagramms & Comments
+## 2. Columns' Definitions
+
+| Index | Column Name | Definition |
+|-------|-------------|------------|
+| 1 | `status` | status of existing checking account in DM (Deutsche Mark) |
+| 2 | `duration` | duration in months for the loan/credit, duration range: 4 - 72 |
+| 3 | `credit_history` | credit history of the applicant |
+| 4 | `purpose` | purpose of the credit |
+| 5 | `amount` | credit amount of the loan |
+| 6 | `savings` | status of savings account in DM (Deutsche Mark) |
+| 7 | `employment_duration` | present employment since |
+| 8 | `installment_rate` | payment-to-income ratio in percentage of disposable income |
+| 9 | `personal_status_sex` | categories with personal status and sex |
+| 10 | `other_deptors` | secondary obligators / guarantors |
+| 11 | `present_residence` | present residence since |
+| 12 | `property` | possible collateral for loan |
+| 13 | `age` | age in years, age range: 19 - 75 |
+| 14 | `other_installment_plans` | other installment plans |
+| 15 | `housing` | indicator of the current housing |
+| 16 | `number_credits` | number of existing credits at this bank |
+| 17 | `job` | int64 | categories of job |
+| 18 | `people_liable` | number of people being liable to provide maintenance for |
+| 19 | `foreign_worker` | flag indicating foreign worksers |
+| 20 | `credit_risk` | Low Risk for customers that properly paid the loan, High Risk otherwise |
+
+---
+
+## 3. Power BI: Diagramms & Comments
 
 ### Dashboard Overview
 
@@ -84,19 +112,19 @@ Within the same age group, borrowers classified as high risk generally have high
 
 ---
 
-## 3. Tableau: Diagramms & Comments
+## 4. Tableau: Diagramms & Comments
 
 ...
 
 ---
 
-## 4. Key Insights
+## 5. Key Insights
 
 ...
 
 ---
 
-## 5. Limitations & Future Enhancements
+## 6. Limitations & Future Enhancements
 
 ### Limitations
 
@@ -107,7 +135,7 @@ Future Enhancements could manipulate/correct the dataset in terms of credit risk
 
 ---
 
-## 6. Author
+## 7. Author
 
 **Nikola Richev**
 
