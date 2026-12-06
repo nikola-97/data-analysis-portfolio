@@ -98,16 +98,36 @@ Within the same age group, borrowers classified as high risk generally have high
 
 <img width="721" height="404" alt="image" src="https://github.com/user-attachments/assets/363f0c40-4640-46c9-a3e8-15d9c3f26898" />
 
+2.4.2
+
+...
+
 <img width="718" height="397" alt="image" src="https://github.com/user-attachments/assets/bab0a089-5f26-402f-9e8e-b52f79103183" />
 
+2.4.3
+
+...
+
 <img width="719" height="405" alt="image" src="https://github.com/user-attachments/assets/4a34d198-5a72-4b0e-811f-f6f7ccb75adf" />
+
+2.4.4
+
+...
+
 
 Borrowers aged 30-39:
 
 <img width="722" height="404" alt="image" src="https://github.com/user-attachments/assets/22ce8f3f-28d3-4ba6-8768-9db4410a27e3" />
 
+2.4.5
+
+...
+
 <img width="721" height="400" alt="image" src="https://github.com/user-attachments/assets/4439a85b-1bb5-429f-a20b-e0ece594abfe" />
 
+2.4.6
+
+...
 
 ### Average Loan Duration (in months) 
 
@@ -158,4 +178,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 04.12.2026*
+*Last updated: 06.12.2026*
