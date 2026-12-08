@@ -12,8 +12,7 @@
 3. [Power BI: Diagrams & Comments](#3-power-bi-diagrams--comments)
 4. [Tableau: Diagrams & Comments](#4-tableau-diagrams--comments)
 5. [Key Insights](#5-key-insights)
-6. [Limitations & Future Enhancements](#6-limitations--future-enhancements)
-7. [Author](#7-author)
+6. [Author](#6-author)
 ---
 
 ## 1. General Information
@@ -162,18 +161,7 @@ The tree map (2.6) depicts the average loan duration by housing status and credi
 
 ---
 
-## 6. Limitations & Future Enhancements
-
-### Limitations
-
-
-### Enhancements
-
-Future Enhancements could manipulate/correct the dataset in terms of credit risk classification. 
-
----
-
-## 7. Author
+## 6. Author
 
 **Nikola Richev**
 
