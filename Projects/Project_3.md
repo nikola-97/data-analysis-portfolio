@@ -28,9 +28,9 @@
 ### Data Workflow
 
 1. **Source:** Kaggle, [German Credit Data](https://www.kaggle.com/datasets/jumpingdino/german-credit-dataset)
-2. **Data Transformation with PowerQuery:**
-3. **Dividing the Age column into Age Groups:**
-4. **Manipulating the dataset:**
+2. **Data Transformation with PowerQuery and Python:** As part of the data preprocessing procedure, column names were translated into English, the telephone_number variable was excluded, and numerical encodings were recoded into verbally descriptive categories. These modifications were implemented to improve dataset readability and minimize potential statistical confusion. The same transformation process was conducted using Python to ensure consistency and reproducibility.
+3. **Dividing the Age column into Age Groups in Power BI**
+4. **Manipulating the dataset:** In the original dataset, savings were reported in categorical intervals (0-100 DM, 200-500 DM, 500-1,000 DM, and 1,000 DM or more). For visualization purposes, each category was converted into a single representative value using its midpoint. This approach assumes that the calculated midpoints (e.g., (0 + 200)/2 = 100) provide a reasonable approximation of the underlying savings amounts, thereby enabling a more intuitive representation of the relationships observed in the data.
 
 ---
 
@@ -77,7 +77,7 @@
 
 The Y-axis displays the average credit amount of borrowers while the X-axis represents the age groupings. Each bar demonstrates the investment purposes for the given age group. Especially when analyzing consumer behavior, this bar chart helps to understand which are the investment purposes of loans. In the context of banking management, one could derive important information about loan demand and investment preferences across age groups. 
 
-Debtors from the age group 30-39 seem to be the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
+Debtors from the age group 30-39 are the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
 
 Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
 Diagram 2.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
@@ -86,7 +86,9 @@ Diagram 2.3 (below) demonstrates to what extent average credit amount differs ac
 
 2.3
 
-...
+One limitation of this analysis is the ambiguous structure of certain sex-status categories, such as *female: non-single/male: single*. Because multiple demographic groups are combined into a single category, interpreting differences in average credit amounts becomes difficult. For instance, this category records the highest average credit amount (approximately 3.2k DM) among individuals with savings of roughly 300 DM.
+
+The visualization also reveals notable patterns among *divorced/separated* and *married/widowed men*, who receive comparatively high credit amounts despite representing groups with substantially different savings levels. While these findings may reflect broader socioeconomic dynamics, the dataset does not provide sufficient information to determine the factors driving these differences. Consequently, the results should be interpreted as exploratory observations rather than explanatory evidence.
 
 ### Relationship of Savings, Credit Risk, Loan Duration and Credit History across Age Groups
 
@@ -94,26 +96,30 @@ Diagram 2.3 (below) demonstrates to what extent average credit amount differs ac
 
 2.4.1 
 
-Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram in 2.4.1 changes to:
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram for borrowers aged 40-49 in 2.4.1 changes to:
 
 <img width="721" height="404" alt="image" src="https://github.com/user-attachments/assets/363f0c40-4640-46c9-a3e8-15d9c3f26898" />
 
 2.4.2
 
-...
+As already mentioned earlier, credit risk assessment is not only based on amount of savings. It depends from additional factors such as loan duration, credit history, number of credit aprovals in the past and their disbursement. Furthermore, *purpose* was added to the diagram (as drill-down) to investigate the risk assessment and to what extent it could be classified as trustworthy. 
 
 <img width="718" height="397" alt="image" src="https://github.com/user-attachments/assets/bab0a089-5f26-402f-9e8e-b52f79103183" />
 
 2.4.3
 
-...
+Among borrowers aged 40-49, an average credit amount of approximately 12 000 DM was classified as low risk despite a recorded delay in repaying previous loans. One possible explanation is the stated loan purpose, retraining, which may have been perceived as less risky than more speculative activities such as stock market investments or entrepreneurial ventures.
+
+Nevertheless, an individual's repayment history remains an important factor in credit risk assessment, particularly for long-term loans with repayment periods of up to 48 months. Delays in previous repayments may indicate a higher probability of future repayment difficulties, making such cases relevant for lenders' risk evaluation processes.
+ 
 
 <img width="719" height="405" alt="image" src="https://github.com/user-attachments/assets/4a34d198-5a72-4b0e-811f-f6f7ccb75adf" />
 
 2.4.4
 
-...
+From a banking perspective, long-term lending decisions should consider not only the loan purpose and borrower characteristics but also the applicant's credit history. While modern banking systems benefit from regulatory frameworks and liquidity management mechanisms designed to mitigate financial risks, prudent lending practices still require careful consideration of adverse scenarios when assigning risk classifications to different borrower profiles.
 
+**Excursion:** Banks use to perform maturity transformation. This is the process by which banks fund long-term loans with short-term deposits. It is a trade-off between rentability and liquidity.
 
 Borrowers aged 30-39:
 
@@ -121,13 +127,12 @@ Borrowers aged 30-39:
 
 2.4.5
 
-...
 
 <img width="721" height="400" alt="image" src="https://github.com/user-attachments/assets/4439a85b-1bb5-429f-a20b-e0ece594abfe" />
 
 2.4.6
 
-...
+Similarly, among borrowers aged 30-39, an average credit amount of approximately 8,000 DM with a repayment period of 48 months was classified as low risk, despite a previous delay in loan repayment and the existence of two to three active credits at the same bank. 
 
 ### Average Loan Duration (in months) 
 
