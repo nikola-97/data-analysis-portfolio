@@ -22,7 +22,7 @@
 | Category | Tool(s) Used |
 |----------|-------------|
 | Data Storage | CSV |
-| Data Processing | Power BI, PowerQuery, Python (Pandas) |
+| Data Processing | Power BI, PowerQuery, Python (Pandas), Tableau |
 
 ### Data Workflow
 
@@ -176,26 +176,35 @@ The interpretation changes considerably depending on the level of aggregation. S
 
 ### Dashboard Overview
 
-...
+<img width="1346" height="722" alt="image" src="https://github.com/user-attachments/assets/949aa420-152d-41c6-88b4-af4248971bdd" />
+
+4.1
 
 ### Credit Profiles: Amount (Sum), History, Risk
 
-...
+<img width="1107" height="496" alt="image" src="https://github.com/user-attachments/assets/b6a310e0-16cc-4130-8907-8b3eeb243cf0" />
+
+4.2
 
 ### Credit Profiles: Amount (Sum) and Risk across Age Groups
 
-...
+<img width="957" height="490" alt="image" src="https://github.com/user-attachments/assets/2c831011-32fa-47cc-b744-646d7b753fb2" />
+
+4.3
 
 ### Credit Risk across Age Groups
 
-...
+<img width="1159" height="523" alt="image" src="https://github.com/user-attachments/assets/60d84011-24e8-44be-acba-b9da190ca45c" />
+
+4.4
 
 ### Box Plot: Credit Amount (Sum) and Employment Duration across Jobs
 
-image
+<img width="1145" height="536" alt="image" src="https://github.com/user-attachments/assets/94bc8a51-d102-45e9-a6ae-29f23805b88d" />
 
 4.5
 
+**Values:**
 | Box Plot \ Job | Managerial | Skilled | Unskilled Nonresident | Unskilled Resident |
 |----------------|------------|---------|-----------------------|--------------------|
 | Upper Whisker | 179 875 | 688 478 | 50 459 | 115 523 |
