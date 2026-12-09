@@ -17,7 +17,7 @@ I will start easy and I will try to make each subsequent project more complex th
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
     + Iranian Transactions
 * **Tableau**
-    + German Credit Data
+    + [German Credit Data](#project-3-german-credit-data-visualizations)
     + Iranian Transactions
 
 --- 
