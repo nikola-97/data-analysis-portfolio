@@ -16,10 +16,12 @@ I will start easy and I will try to make each subsequent project more complex th
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
     + Iranian Transactions
+    + KPI
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
     + Iranian Transactions
-
+* **Machine Learning:**
+    + ...
 --- 
 
 ## Project 1: German Credit Data
