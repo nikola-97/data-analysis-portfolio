@@ -77,8 +77,12 @@ I will start easy and I will try to make each subsequent project more complex th
 **Results:** It is suggested that the results point to the single conclusion that counterintuitive patterns exist in the dataset due to a **misclassification** between the high-risk and low-risk categories. Importantly, these insights were largely brought to light through the visual presentation of the dataset, underscoring the importance of visualization in statistical analysis. Furthermore, these findings provide a rationale for analyzing data from the finance and banking sector concerning the characterization of different risk levels among borrowers.
 
 **Project Duration:**
-  * Power BI: 3 hours (04.12.2026)
-  * Tableau:
+  * Visualizations:
+    + Power BI: 3 hours (04.12.2026)
+    + Tableau: 2 hours (09.12.2026)
+  * Interpretation:
+    + Power BI:
+    + Tableau: 
 
 **More about the Project:** [Project 3](Projects/Project_3.md)
 
