@@ -151,7 +151,25 @@ The tree map (2.6) depicts the average loan duration by housing status and credi
 
 ## 4. Tableau: Diagrams & Comments
 
+### Sum vs. Mean Analysis
+
+The interpretation changes considerably depending on the level of aggregation. Sum analysis identifies the most economically significant age group, while mean analysis reveals differences in individual credit behavior.
+
+### Renamed Categories
+
+**Credit History:**
+| Original Category Name | Renamed To |
+|------------------------|------------|
+| all credits at this bank paid back duly | Repaid |
+| critical account/other credits elsewhere | External Risk |
+| delay in paying off in the past | Past Delay |
+| existing credits paid back duly until now | Good Standing |
+| no credits taken/all credits paid back duly | Clean History |
+
+### Dashboard Overview
+
 ...
+
 
 ---
 
