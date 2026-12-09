@@ -166,10 +166,43 @@ The interpretation changes considerably depending on the level of aggregation. S
 | existing credits paid back duly until now | Good Standing |
 | no credits taken/all credits paid back duly | Clean History |
 
+**Job:**
+| Original Category Name | Renamed To |
+|------------------------|------------|
+| unemployed/unskilled - non-resident | Unskilled Nonresident |
+| unskilled - resident | Unskilled Resident |
+| skilled employee/official | Skilled |
+| manager/self-employed/highly qualified employee | Managerial |
+
 ### Dashboard Overview
 
 ...
 
+### Credit Profiles: Amount (Sum), History, Risk
+
+...
+
+### Credit Profiles: Amount (Sum) and Risk across Age Groups
+
+...
+
+### Credit Risk across Age Groups
+
+...
+
+### Box Plot: Credit Amount (Sum) and Employment Duration across Jobs
+
+image
+
+4.5
+
+| Box Plot \ Job | Managerial | Skilled | Unskilled Nonresident | Unskilled Resident |
+|----------------|------------|---------|-----------------------|--------------------|
+| Upper Whisker | 179 875 | 688 478 | 50 459 | 115 523 |
+| Upper Hinge | 179 875 | 471 021 | 29 547 | 115 523 |
+| Median | 169 346 | 419 394 | 8 635 | 8 635 | 82 178 |
+| Lower Hinge | 125 123 | 325 872 | 4 967 | 72 474 |
+| Lower Whisker | 57 792 | 325 872 | 1 299 | 72 474 |
 
 ---
 
