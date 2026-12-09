@@ -49,7 +49,7 @@ FROM iran_trans_copy1;
 
 UPDATE iran_trans_copy1
 SET card_type = 'Master Card'
-WHERE card_type IN ('MastCard', 'Master-Card');
+WHERE card_type IN ('MastCard', 'Master-Card', 'MasterCard');
 
 UPDATE iran_trans_copy1
 SET card_type = 'Visa'
