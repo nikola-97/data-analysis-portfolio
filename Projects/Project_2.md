@@ -101,7 +101,7 @@ And the DataFrame below is the result:
 ### Mistakes
 | SQL | Python |
 |-----|--------|
-| The DISTINCT command did not show all unique values of **card_type** and there was no further investigation. Therefore a card type named as MasterCard still exists in the table. | Did not check if there is a time format in Python. Consequently, **trans_time** is being classified as an object. |
+| The DISTINCT command did not show all unique values of **card_type** and there was no further investigation. Therefore a card type named as MasterCard existed in the table. | Did not check if there is a time format in Python. Consequently, **trans_time** is being classified as an object. |
 | Added a trans_id column without ordering by date and time first. | Resetting the index before ordering by date and time. Thereafter, the index needed to be reset again. |
 
 ### Enhancements
