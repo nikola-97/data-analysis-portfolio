@@ -66,24 +66,24 @@
 
 <img width="764" height="431" alt="image" src="https://github.com/user-attachments/assets/62c0de72-dd7e-4901-82a7-2223dc07974c" />
 
-2.1
+3.1
 
 ### Average Credit Amount (in DM)
 
 <img width="692" height="422" alt="image" src="https://github.com/user-attachments/assets/8521f76b-d3a2-4d55-87e1-67c29e54c42a" />
 
-2.2
+3.2
 
 The Y-axis displays the average credit amount of borrowers while the X-axis represents the age groupings. Each bar demonstrates the investment purposes for the given age group. Especially when analyzing consumer behavior, this bar chart helps to understand which are the investment purposes of loans. In the context of banking management, one could derive important information about loan demand and investment preferences across age groups. 
 
 Debtors from the age group 30-39 are the ones who invest the most. Surprisingly, debtors aged between 60-68 years show the highest average investment of 14.8k Deutsche Mark (DM) for buisness purposes.  
 
 Importantly, one would automatically ask questions concerning the interaction between financial and demographic factors. 
-Diagram 2.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
+Diagram 3.3 (below) demonstrates to what extent average credit amount differs across Sex/Martial Status by Savings:
 
 <img width="767" height="353" alt="image" src="https://github.com/user-attachments/assets/fdaf9f03-4c25-4f5e-9714-37e1bcc375ad" />
 
-2.3
+3.3
 
 One limitation of this analysis is the ambiguous structure of certain sex-status categories, such as *female: non-single/male: single*. Because multiple demographic groups are combined into a single category, interpreting differences in average credit amounts becomes difficult. For instance, this category records the highest average credit amount (approximately 3.2k DM) among individuals with savings of roughly 300 DM.
 
@@ -93,19 +93,19 @@ The visualization also reveals notable patterns among *divorced/separated* and *
 
 <img width="499" height="323" alt="image" src="https://github.com/user-attachments/assets/59eb5cd8-d9ca-42c6-a657-92dea0cdfdb4" />
 
-2.4.1 
+3.4.1 
 
-Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram for borrowers aged 40-49 in 2.4.1 changes to:
+Within the same age group, borrowers classified as high risk generally have higher average credit amounts than borrowers classified as low risk. One could suggest that larger credit amounts may be associated with increased credit risk independent of age. By adding Loan Duration the diagram for borrowers aged 40-49 in 3.4.1 changes to:
 
 <img width="721" height="404" alt="image" src="https://github.com/user-attachments/assets/363f0c40-4640-46c9-a3e8-15d9c3f26898" />
 
-2.4.2
+3.4.2
 
 As already mentioned earlier, credit risk assessment is not only based on amount of savings. It depends from additional factors such as loan duration, credit history, number of credit aprovals in the past and their disbursement. Furthermore, *purpose* was added to the diagram (as drill-down) to investigate the risk assessment and to what extent it could be classified as trustworthy. 
 
 <img width="718" height="397" alt="image" src="https://github.com/user-attachments/assets/bab0a089-5f26-402f-9e8e-b52f79103183" />
 
-2.4.3
+3.4.3
 
 Among borrowers aged 40-49, an average credit amount of approximately 12 000 DM was classified as low risk despite a recorded delay in repaying previous loans. One possible explanation is the stated loan purpose, retraining, which may have been perceived as less risky than more speculative activities such as stock market investments or entrepreneurial ventures.
 
@@ -114,7 +114,7 @@ Nevertheless, an individual's repayment history remains an important factor in c
 
 <img width="719" height="405" alt="image" src="https://github.com/user-attachments/assets/4a34d198-5a72-4b0e-811f-f6f7ccb75adf" />
 
-2.4.4
+3.4.4
 
 From a banking perspective, long-term lending decisions should consider not only the loan purpose and borrower characteristics but also the applicant's credit history. While modern banking systems benefit from regulatory frameworks and liquidity management mechanisms designed to mitigate financial risks, prudent lending practices still require careful consideration of adverse scenarios when assigning risk classifications to different borrower profiles.
 
@@ -124,12 +124,12 @@ Borrowers aged 30-39:
 
 <img width="722" height="404" alt="image" src="https://github.com/user-attachments/assets/22ce8f3f-28d3-4ba6-8768-9db4410a27e3" />
 
-2.4.5
+3.4.5
 
 
 <img width="721" height="400" alt="image" src="https://github.com/user-attachments/assets/4439a85b-1bb5-429f-a20b-e0ece594abfe" />
 
-2.4.6
+3.4.6
 
 Similarly, among borrowers aged 30-39, an average credit amount of approximately 8,000 DM with a repayment period of 48 months was classified as low risk, despite a previous delay in loan repayment and the existence of two to three active credits at the same bank. 
 
@@ -137,15 +137,15 @@ Similarly, among borrowers aged 30-39, an average credit amount of approximately
 
 <img width="459" height="324" alt="image" src="https://github.com/user-attachments/assets/5cd70791-a2d4-4689-b1c1-76c784520230" />
 
-2.5
+3.5
 
 Figure 2.5 presents the average loan duration by age group. The value shown in the center of the donut chart (20.9 months) indicates the overall mean loan duration across all age groups.
 
 <img width="336" height="257" alt="image" src="https://github.com/user-attachments/assets/eba36d84-8643-482e-b0a7-25375752af27" />
 
-2.6
+3.6
 
-The tree map (2.6) depicts the average loan duration by housing status and credit risk. Although it is not very informative on its own, together with the other diagrams it provides an additional representation of credit risk.
+The tree map (3.6) depicts the average loan duration by housing status and credit risk. Although it is not very informative on its own, together with the other diagrams it provides an additional representation of credit risk.
 
 ---
 
@@ -194,7 +194,11 @@ The bar chart in 4.2 illustrates the summed credit amount across credit history 
 
 4.3
 
-As in 4.3 shown, borrowers aged between 30 and 39 recieved the highest low-risk credit amount and the second-highest high-risk credit amount. In contrast, the reason for 70 y.o. and older borrowers to recieve less amount is the number of borrowers in that group (see 4.4).
+As in 4.3 shown, borrowers aged between 30 and 39 recieved the highest low-risk credit amount and the second-highest high-risk credit amount. In contrast, 70 y.o. and older borrowers recieve much less credit amount. The reason is simply the number of borrowers within each age group (see 4.4). Importantly, the youngest age group (19-29) recieves the highest sum of credit amount in total due to its number of borrowers. Further evidence indicated that younger borrowers have higher consumption needs, particularly regarding expenditures for household equipment, furniture, and residential improvements (see 3.2).
+
+<img width="632" height="516" alt="image" src="https://github.com/user-attachments/assets/51d4c11f-e672-46ab-967f-9715b6f10522" />
+
+4.4
 
 ### Credit Risk across Age Groups
 
@@ -202,18 +206,22 @@ As in 4.3 shown, borrowers aged between 30 and 39 recieved the highest low-risk 
 
 4.5
 
+This visualization shows what part of each age group belongs to the low-risk and high-risk group.
+
 ### Box Plot: Credit Amount (Sum) and Employment Duration across Jobs
 
 <img width="1145" height="536" alt="image" src="https://github.com/user-attachments/assets/94bc8a51-d102-45e9-a6ae-29f23805b88d" />
 
 4.6
 
+The box plot indicates substantial differences in loan amounts across job categories. Skilled workers with work experience (WE) of 4 to 7 years exhibit the highest median amount and the greatest variability, suggesting both larger and more dispersed loan values. Managerial workers, having work experience of 1 to 4 years, have intermediate amounts, while unskilled residence (WE of 4 to 7 years) and especially unskilled nonresidence groups (WE of less than a year) show considerably lower median amounts. The distribution for skilled workers appears right-skewed, with relatively high values extending the upper tail.
+
 **Values:**
 | Box Plot \ Job | Managerial | Skilled | Unskilled Nonresident | Unskilled Resident |
 |----------------|------------|---------|-----------------------|--------------------|
 | Upper Whisker | 179 875 | 688 478 | 50 459 | 115 523 |
 | Upper Hinge | 179 875 | 471 021 | 29 547 | 115 523 |
-| Median | 169 346 | 419 394 | 8 635 | 8 635 | 82 178 |
+| Median | 169 346 | 419 394 | 8 635 | 82 178 |
 | Lower Hinge | 125 123 | 325 872 | 4 967 | 72 474 |
 | Lower Whisker | 57 792 | 325 872 | 1 299 | 72 474 |
 
@@ -221,7 +229,9 @@ As in 4.3 shown, borrowers aged between 30 and 39 recieved the highest low-risk 
 
 ## 5. Key Insights
 
-...
+**1. Insight:** Visualizations revealed counterintuitive patterns of credit risk assessment, leading to the conclusion that diagrams contribute to a greater understanding of datasets and the following decision-making process.
+
+**2. Insight:** Both sum and mean analysis illustrated different ways of analysis, supporting the overall understanding of the data.
 
 ---
 
@@ -235,4 +245,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 09.12.2026*
+*Last updated: 10.12.2026*
