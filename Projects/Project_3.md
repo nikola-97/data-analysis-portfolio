@@ -53,7 +53,7 @@
 | 14 | `other_installment_plans` | other installment plans |
 | 15 | `housing` | indicator of the current housing |
 | 16 | `number_credits` | number of existing credits at this bank |
-| 17 | `job` | int64 | categories of job |
+| 17 | `job` | categories of job |
 | 18 | `people_liable` | number of people being liable to provide maintenance for |
 | 19 | `foreign_worker` | flag indicating foreign worksers |
 | 20 | `credit_risk` | Low Risk for customers that properly paid the loan, High Risk otherwise |
