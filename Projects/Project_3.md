@@ -153,7 +153,7 @@ The tree map (2.6) depicts the average loan duration by housing status and credi
 
 ### Sum vs. Mean Analysis
 
-The interpretation changes considerably depending on the level of aggregation. Sum analysis identifies the most economically significant age group, while mean analysis reveals differences in individual credit behavior.
+The interpretation changes considerably depending on the level of aggregation. Sum analysis identifies the most economically significant age group, while mean analysis reveals differences in individual credit behavior. In contrast to the analysis in Power BI, the following diagrams in Tableau focus mainly on summed Credit Amount rather than the average values. The Tableau-part of the analysis contributes therefore to an overall statistical analysis of the *German Credit Dataset* by observing averages as well as summed values.
 
 ### Renamed Categories
 
@@ -186,23 +186,27 @@ The interpretation changes considerably depending on the level of aggregation. S
 
 4.2
 
+The bar chart in 4.2 illustrates the summed credit amount across credit history profiles, divided into credit risk. In every profile the total amount of lended credits is classified as low risk. Profiles with clean credit history indicate the highest summed credit amount for both low and high risk categories, whereas risky profiles show the lowest summed amounts, which is intuitive. 
+
 ### Credit Profiles: Amount (Sum) and Risk across Age Groups
 
 <img width="957" height="490" alt="image" src="https://github.com/user-attachments/assets/2c831011-32fa-47cc-b744-646d7b753fb2" />
 
 4.3
 
+As in 4.3 shown, borrowers aged between 30 and 39 recieved the highest low-risk credit amount and the second-highest high-risk credit amount. In contrast, the reason for 70 y.o. and older borrowers to recieve less amount is the number of borrowers in that group (see 4.4).
+
 ### Credit Risk across Age Groups
 
 <img width="1159" height="523" alt="image" src="https://github.com/user-attachments/assets/60d84011-24e8-44be-acba-b9da190ca45c" />
 
-4.4
+4.5
 
 ### Box Plot: Credit Amount (Sum) and Employment Duration across Jobs
 
 <img width="1145" height="536" alt="image" src="https://github.com/user-attachments/assets/94bc8a51-d102-45e9-a6ae-29f23805b88d" />
 
-4.5
+4.6
 
 **Values:**
 | Box Plot \ Job | Managerial | Skilled | Unskilled Nonresident | Unskilled Resident |
