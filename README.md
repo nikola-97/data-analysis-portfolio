@@ -88,7 +88,7 @@ I will start easy and I will try to make each subsequent project more complex th
     + Tableau: 2 hours (09.12.2026)
   * Interpretation (and understanding of the diagrams):
     + Power BI: 5 hours (05.12. & 08.12.2026) 
-    + Tableau: x hours (10.12.)
+    + Tableau: 1,5 hours (10.12.)
 
 **More about the Project:** [Project 3](Projects/Project_3.md)
 
