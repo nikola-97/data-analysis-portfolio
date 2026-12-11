@@ -153,7 +153,7 @@ The tree map (3.6) depicts the average loan duration by housing status and credi
 
 ### Sum vs. Mean Analysis
 
-The interpretation changes considerably depending on the level of aggregation. Sum analysis identifies the most economically significant age group, while mean analysis reveals differences in individual credit behavior. In contrast to the analysis in Power BI, the following diagrams in Tableau focus mainly on summed Credit Amount rather than the average values. The Tableau-part of the analysis contributes therefore to an overall statistical analysis of the *German Credit Dataset* by observing averages as well as summed values.
+The interpretation changes considerably depending on the level of aggregation. Sum analysis identifies the most economically significant age group, while mean analysis reveals differences in individual credit behavior. In contrast to the analysis in Power BI, the following diagrams in Tableau focus mainly on summed Credit Amount rather than the average values. The Tableau-part of the analysis contributes therefore to an overall statistical analysis of the *German Credit Dataset* by observing averages (Power BI) as well as summed values.
 
 ### Renamed Categories
 
@@ -186,7 +186,7 @@ The interpretation changes considerably depending on the level of aggregation. S
 
 4.2
 
-The bar chart in 4.2 illustrates the summed credit amount across credit history profiles, divided into credit risk. In every profile the total amount of lended credits is classified as low risk. Profiles with clean credit history indicate the highest summed credit amount for both low and high risk categories, whereas risky profiles show the lowest summed amounts, which is intuitive. 
+The bar chart in 4.2 illustrates the summed credit amount across credit history profiles, divided into credit risk. In every profile the total amount of lended credits is classified as low risk. Profiles with clean credit history indicate the highest summed credit amount for both low and high risk categories, whereas risky profiles show the lowest summed amounts. 
 
 ### Credit Profiles: Amount (Sum) and Risk across Age Groups
 
