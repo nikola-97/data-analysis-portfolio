@@ -7,17 +7,17 @@ I will start easy and I will try to make each subsequent project more complex th
 ## Contents
 
 * **Python**
-    + [German Credit Data](#project-1-german-credit-data)
+    + [German Credit Data (Data Science)](#project-1-german-credit-data-data-science)
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + 
+    + Iranian Transactions (Data Science)
  
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + 
+    + [Iranian Transactions (Improving Data)](#project-3-iranian-transactions-improving-data) (coming soon)
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
-    + Iranian Transactions
+    + Iranian Transactions 
     + KPI
 
 * **Tableau**
@@ -28,7 +28,7 @@ I will start easy and I will try to make each subsequent project more complex th
     + ...
 --- 
 
-## Project 1: German Credit Data
+## Project 1: German Credit Data (Data Science)
 
 **Code:** [project_1.ipynb](Projects/Codes/project_1.ipynb)
 
@@ -38,7 +38,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Skills:** data analysis, logistic regression, data visualization
 
-**Technology:** Python, Pandas, Numpy, Scipy, Matplotlib 
+**Technology:** Python, Pandas, Scipy, Matplotlib 
 
 **Results:** The odds-ratio analysis indicates that financial characteristics provide stronger information about creditworthiness than demographic characteristics. Higher savings categories exhibit substantially elevated odds of belonging to the low-risk credit group relative to the reference category. In contrast, occupational categories remain close to the no-effect threshold (Odds Ratio = 1), suggesting limited predictive value after controlling for other variables. Several loan-purpose categories display meaningful positive effects, although some estimates are accompanied by wide confidence intervals, indicating greater uncertainty.
 
@@ -47,6 +47,10 @@ I will start easy and I will try to make each subsequent project more complex th
 * interpretation: ~ 6 hours (30.10., 02.11.26 - 05.11.26)
 
 **More about the Project:** [Project 1](Projects/Project_1.md)
+
+**Related Projects:**
+* using the same dataset: [Project 3](#project-3-german-credit-data-visualizations) 
+* in the same topic (Data Science): Project 5
 
 ---
 
@@ -94,7 +98,37 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 4: Iranian Transactions (Visualizations)
+## Project 4: Iranian Transactions (Improving Data)
+
+**Code:**
+
+**Description:**
+
+**Skills:** data updating, table joins
+
+**Technology:** MySQL
+
+**Project Duration:**
+
+**Results:**
+
+---
+
+## Project 5: Iranian Transactions (Data Science)
+
+**Code:**
+
+**Description:**
+
+**Skills:** data analysis, regression, prognoses
+
+**Technology:** Python (Pandas, Scipy, Matplotlib)
+
+**Results:**
+
+---
+
+## Project 6: Iranian Transactions (Visualizations)
 
 **Description:**
 
