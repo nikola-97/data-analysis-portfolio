@@ -8,9 +8,10 @@
 
 1. [General Information](#1-general-information)
 2. [MySQL: Tables & Comments](#2-mysql-tables--comments)
-3. [Python: Data Frames & Comments](#3-python-data-frames--comments)
-4. [Mistakes & Future Enhancements](#4-mistakes--future-enhancements)
-5. [Author](#5-author)
+3. [Handling NULL-Values and Extreme Outliers in SQL](#3-handling-null-values-and-extreme-outliers-in-sql-12.12.2026)
+4. [Python: Data Frames & Comments](#4-python-data-frames--comments)
+5. [Mistakes & Future Enhancements](#5-mistakes--future-enhancements)
+6. [Author](#6-author)
 ---
 
 ## 1. General Information
@@ -73,30 +74,41 @@ The table below visualizes the iranian_transactions dataset.
 
 <img width="427" height="292" alt="image" src="https://github.com/user-attachments/assets/15175cc7-0cfe-42c9-a5b7-d13fa9b3465b" />
 
+2.1
+
 The **status** column contained multiple variations of the values *success* and *fail*, resulting in inconsistent categorization. Similar standardization issues were identified in the **card_type** and **city** columns. These inconsistencies were resolved through data cleaning procedures, resulting in a standardized and reliable dataset, as shown in the table below.
 
 <img width="507" height="313" alt="image" src="https://github.com/user-attachments/assets/d260e19d-6110-4c61-9610-215483876cad" />
 
-**Final Result:** iran_trans_copy1
+2.2: **Final Result** (iran_trans_copy1)
 
 **Notice:** Extreme transaction amounts may indicate transactions involving foreign currencies that have a higher value than the Iranian Rial. Moreover, negative and positive values ​​indicate cash flows.
 
 ---
 
-## 3. Python: Data Frames & Comments
+## 3. Handling NULL-Values and Extreme Outliers in SQL (12.12.2026)
+
+...
+
+---
+
+## 4. Python: Data Frames & Comments
 
 That is how the DataFrame of Iranian_Transactions looks like in Python:
 
 <img width="480" height="165" alt="image" src="https://github.com/user-attachments/assets/0527e99c-68c2-4a95-b63d-631e9afda196" />
 
+3.1
+
 And the DataFrame below is the result:
 
 <img width="561" height="394" alt="image" src="https://github.com/user-attachments/assets/70da9f1a-bd96-4a68-b373-483e40bff375" />
 
+3.2
 
 ---
 
-## 4. Mistakes & Future Enhancements
+## 5. Mistakes & Future Enhancements
 
 ### Mistakes
 | SQL | Python |
@@ -111,7 +123,7 @@ And the DataFrame below is the result:
 
 ---
 
-## 5. Author
+## 6. Author
 
 **Nikola Richev**
 
@@ -121,4 +133,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 02.12.2026*
+*Last updated: 12.12.2026*
