@@ -100,7 +100,7 @@ A NULL value may be replaced with 0 in numerical columns if zero is a meaningful
 Therefore, it is essential to first understand the dataset's structure and context so that these specific values ​​can be properly corrected. These decisions are crucial because they determine the quality of the statistical analysis. The statistical analysis, in turn, provides results that inform future decisions. 
 
 ### How?
-For this reason, and for demonstration purposes, the following steps were taken to make data analysis in project x more interesting:
+For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
    1. Create a new column called *risk* as indicator for risky transactions;
    2. Determine the risk levels by using CASE in SQL;
    3. Dataset is ready for analysis.  
