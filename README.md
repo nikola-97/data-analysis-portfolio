@@ -6,6 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 *Last updated: 12.12.2026*
 
+---
 ## Contents
 
 * **Python**
