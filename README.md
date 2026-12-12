@@ -54,7 +54,7 @@ I will start easy and I will try to make each subsequent project* more complex t
 
 **Related Projects:**
 * using the same dataset: [Project 3](#project-3-german-credit-data-visualizations) 
-* in the same topic (Data Science): Project 5
+* in the same topic (Data Science): Project 4
 
 ---
 
@@ -102,29 +102,13 @@ I will start easy and I will try to make each subsequent project* more complex t
 
 ---
 
-## Project 4: Iranian Transactions (Improving Data)
+## Project 4: Iranian Transactions (Data Science)
 
 **Code:**
 
 **Description:**
 
-**Skills:** data updating, table joins
-
-**Technology:** MySQL
-
-**Project Duration:**
-
-**Results:**
-
----
-
-## Project 5: Iranian Transactions (Data Science)
-
-**Code:**
-
-**Description:**
-
-**Skills:** data analysis, regression, prognoses
+**Skills:** data analysis, regression, prognose
 
 **Technology:** Python (Pandas, Scipy, Matplotlib)
 
@@ -132,7 +116,7 @@ I will start easy and I will try to make each subsequent project* more complex t
 
 ---
 
-## Project 6: Iranian Transactions (Visualizations)
+## Project 5: Iranian Transactions (Visualizations)
 
 **Description:**
 
