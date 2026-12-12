@@ -8,7 +8,7 @@
 
 1. [General Information](#1-general-information)
 2. [MySQL: Tables & Comments](#2-mysql-tables--comments)
-3. [Handling NULL-Values and Extreme Outliers in SQL](#3-handling-null-values-and-extreme-outliers-in-sql-12.12.2026)
+3. [Handling NULL-Values and Extreme Outliers in SQL](#3-handling-null-values-and-extreme-outliers-in-sql)
 4. [Python: Data Frames & Comments](#4-python-data-frames--comments)
 5. [Mistakes & Future Enhancements](#5-mistakes--future-enhancements)
 6. [Author](#6-author)
@@ -86,7 +86,7 @@ The **status** column contained multiple variations of the values *success* and 
 
 ---
 
-## 3. Handling NULL-Values and Extreme Outliers in SQL (12.12.2026)
+## 3. Handling NULL-Values and Extreme Outliers in SQL 
 
 ...
 
