@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project* more complex t
 
 *This only applies to the new datasets.
 
-*Last update: 12.12.2026*
+*Last updated: 12.12.2026*
 
 ## Contents
 
