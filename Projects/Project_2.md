@@ -92,7 +92,7 @@ Extreme outliers and NULL values have to be treated with caution as they are con
 
 A really helpful rule for NULL values: Does NULL mean "the value is 0" or "the value is unknown"?
 * If it means 0, replace it.
-* If it means unknown, keep NULL.
+* If it means unknown, keep NULL or rename to *Unknown*.
 
 A NULL value may be replaced with 0 in numerical columns if zero is a meaningful value and the substitution does not distort the analysis. However, replacing missing values with zero can bias aggregation results when the missing value does not truly represent zero. In text columns, NULL values can be replaced with "Unknown" to indicate that the information is unavailable rather than absent.
 
