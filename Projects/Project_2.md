@@ -88,6 +88,7 @@ The **status** column contained multiple variations of the values *success* and 
 
 ## 3. Handling NULL-Values and Extreme Outliers in SQL 
 
+### Why?
 Extreme outliers and NULL values have to be treated with caution as they are context-specific. Within the dataset, extreme outliers ​​are possible because the value of the Iranian currency is much lower than that of the euro. However, in a different context, extreme values ​​could indicate an error or, for example, represent possible money laundering attempts. 
 
 A really helpful rule for NULL values: Does NULL mean "the value is 0" or "the value is unknown"?
@@ -97,6 +98,16 @@ A really helpful rule for NULL values: Does NULL mean "the value is 0" or "the v
 A NULL value may be replaced with 0 in numerical columns if zero is a meaningful value and the substitution does not distort the analysis. However, replacing missing values with zero can bias aggregation results when the missing value does not truly represent zero. In text columns, NULL values can be replaced with "Unknown" to indicate that the information is unavailable rather than absent.
 
 Therefore, it is essential to first understand the dataset's structure and context so that these specific values ​​can be properly corrected. These decisions are crucial because they determine the quality of the statistical analysis. The statistical analysis, in turn, provides results that inform future decisions. 
+
+### How?
+For this reason, and for demonstration purposes, the following steps were taken to make data analysis in project x more interesting:
+   1. Create a new column called *risk* as indicator for risky transactions;
+   2. Determine the risk levels by using CASE in SQL;
+   3. Dataset is ready for analysis.  
+
+### Result: Table Overview
+
+image
 
 ---
 
