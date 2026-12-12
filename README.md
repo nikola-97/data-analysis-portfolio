@@ -16,7 +16,6 @@ I will start easy and I will try to make each subsequent project more complex th
  
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + [Iranian Transactions (Improving Data)](#project-3-iranian-transactions-improving-data) (coming soon)
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
