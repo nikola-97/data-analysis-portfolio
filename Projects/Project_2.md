@@ -123,11 +123,11 @@ The *reliability* column contains the following indicators:
 
 | Value | Indication | Reality Example |
 |-------|------------|-----------------|
-| 9999999999 | Unusually Transaction Candidate (UTC) | money fraud, error |
-| 0 | No-Value Transaction (NVT) | check bank account without withdrawing money |
-| -1 | Invalid Transaction Candidate (ITC) | It is impossible that these are service charges, and besides, such a small amount of money cannot be withdrawn. => invalid |
-| -5000 | Suspicious Transaction Candidate | Its frequency is 722 times within a month, always the same amount. => suspicious |
-| -999999 | UTC | money fraud, error |
+| 9999999999 | unusually | money fraud, error |
+| 0 | no-value | check bank account without withdrawing money |
+| -1 | invalid | It is impossible that these are service charges, and besides, such a small amount of money cannot be withdrawn. => invalid |
+| -5000 | suspicious | Its frequency is 722 times within a month, always the same amount. => suspicious |
+| -999999 | unusually | money fraud, error |
 
 Unlike *status*, *reliability* is not binary. Visually, this would allow to compare status across reliability categories. 
 
