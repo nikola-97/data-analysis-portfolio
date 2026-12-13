@@ -100,8 +100,8 @@ Therefore, it is essential to first understand the dataset's structure and conte
 ### How?
 For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
    1. Check the extreme outliers: Do they appear frequently?
-   2. Create a new column called *reliability* as indicator for suspicious transactions;
-   3. Determine the reliability levels by using CASE in SQL;
+   2. Create a new column called *risk* as indicator for suspicious transactions;
+   3. Determine the risk severity by using CASE in SQL;
    4. Dataset is ready for analysis.  
 
 **Step 1: Check the extreme outliers**
@@ -111,15 +111,15 @@ For this reason, and for demonstration purposes, the following steps were taken 
 
 left: 3.1 | right: 3.2
 
-Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on reliability level. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
+Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on risk level. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
 
 **Step 2: Invent the reliability indicator**
 
-image 
+<img width="566" height="295" alt="image" src="https://github.com/user-attachments/assets/808923c7-7fec-41f4-82f3-2832cf20a060" />
 
 3.3
 
-The *reliability* column contains the following indicators:
+The *risk* column contains the following indicators:
 
 | Value | Indication | Reality Example |
 |-------|------------|-----------------|
@@ -129,7 +129,7 @@ The *reliability* column contains the following indicators:
 | -5000 | suspicious | Its frequency is 722 times within a month, always the same amount. => suspicious |
 | -999999 | unusually | money fraud, error |
 
-Unlike *status*, *reliability* is not binary. Visually, this would allow to compare status across reliability categories. 
+Unlike *status*, *risk* is not binary. Visually, this would allow to compare status across reliability categories. 
 
 ### Result: Table Overview
 
