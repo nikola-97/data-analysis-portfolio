@@ -82,8 +82,6 @@ The **status** column contained multiple variations of the values *success* and 
 
 2.2: **Final Result** (iran_trans_copy1)
 
-**Notice:** Extreme transaction amounts may indicate transactions involving foreign currencies that have a higher value than the Iranian Rial. Moreover, negative and positive values ​​indicate cash flows.
-
 ---
 
 ## 3. Handling NULL-Values and Extreme Outliers in SQL 
@@ -113,7 +111,7 @@ For this reason, and for demonstration purposes, the following steps were taken 
 
 left: 3.1 | right: 3.2
 
-Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines, the extreme outliers will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
+Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on reliability level. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
 
 **Step 2: Invent the reliability indicator**
 
@@ -131,7 +129,7 @@ The *reliability* column contains the following indicators:
 | -5000 | Suspicious Transaction Candidate | Its frequency is 722 times within a month, always the same amount. => suspicious |
 | -999999 | UTC | money fraud, error |
 
-Unlike *status*, *reliability* is not binary. Visually, this would allow to compare across reliability categories. 
+Unlike *status*, *reliability* is not binary. Visually, this would allow to compare status across reliability categories. 
 
 ### Result: Table Overview
 
