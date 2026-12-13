@@ -101,9 +101,15 @@ Therefore, it is essential to first understand the dataset's structure and conte
 
 ### How?
 For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
-   1. Create a new column called *risk* as indicator for risky transactions;
-   2. Determine the risk levels by using CASE in SQL;
-   3. Dataset is ready for analysis.  
+   1. Check the extreme outliers: Do they appear frequently?
+   2. Create a new column called *risk* as indicator for risky transactions;
+   3. Determine the risk levels by using CASE in SQL;
+   4. Dataset is ready for analysis.  
+
+Step 1: Check the extreme outliers:
+image
+
+Important decisions have to be made regarding the structure of the dataset. Due to the several meanings of extreme outliers and because the dataset is used only for demonstration and not within specific guidelines, these values will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater scope.
 
 ### Result: Table Overview
 
