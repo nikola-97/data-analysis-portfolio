@@ -10,7 +10,7 @@
 2. [MySQL: Tables & Comments](#2-mysql-tables--comments)
 3. [Handling NULL-Values and Extreme Outliers in SQL](#3-handling-null-values-and-extreme-outliers-in-sql)
 4. [Python: Data Frames & Comments](#4-python-data-frames--comments)
-5. [Mistakes & Future Enhancements](#5-mistakes--future-enhancements)
+5. [Mistakes & Future Enhancements](#5-mistakes--key-takeaways)
 6. [Author](#6-author)
 ---
 
@@ -154,7 +154,7 @@ And the DataFrame below is the result:
 
 ---
 
-## 5. Mistakes & Future Enhancements
+## 5. Mistakes & Key Takeaways
 
 ### Mistakes
 | SQL | Python |
@@ -162,7 +162,7 @@ And the DataFrame below is the result:
 | The DISTINCT command did not show all unique values of **card_type** and there was no further investigation. Therefore a card type named as MasterCard existed in the table. | Did not check if there is a time format in Python. Consequently, **trans_time** is being classified as an object. |
 | Added a trans_id column without ordering by date and time first. In addition, decisions on handling NULL values and extreme outliers were made after being ready with the *trans_id* column. | Resetting the index before ordering by date and time. Thereafter, the index needed to be reset again. |
 
-### Enhancements
+### Key Takeaways
 | SQL | Python |
 |-----|--------|
 | Always make sure that all values are being standardized, and check why DISTINCT does not show every unique value. Furthermore, a pre-established workflow plan is a fundamental component of good organization and clean results. | Reset the index after every other modification that changes the consistent order of the index. |
