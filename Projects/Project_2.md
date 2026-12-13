@@ -10,7 +10,7 @@
 2. [MySQL: Tables & Comments](#2-mysql-tables--comments)
 3. [Handling NULL-Values and Extreme Outliers in SQL](#3-handling-null-values-and-extreme-outliers-in-sql)
 4. [Python: Data Frames & Comments](#4-python-data-frames--comments)
-5. [Mistakes & Future Enhancements](#5-mistakes--key-takeaways)
+5. [Mistakes & Take Aways](#5-mistakes--key-takeaways)
 6. [Author](#6-author)
 ---
 
