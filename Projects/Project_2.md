@@ -102,14 +102,20 @@ Therefore, it is essential to first understand the dataset's structure and conte
 ### How?
 For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
    1. Check the extreme outliers: Do they appear frequently?
-   2. Create a new column called *risk* as indicator for risky transactions;
-   3. Determine the risk levels by using CASE in SQL;
+   2. Create a new column called *reliability* as indicator for suspicious transactions;
+   3. Determine the reliability levels by using CASE in SQL;
    4. Dataset is ready for analysis.  
 
 Step 1: Check the extreme outliers:
-image
 
-Important decisions have to be made regarding the structure of the dataset. Due to the several meanings of extreme outliers and because the dataset is used only for demonstration and not within specific guidelines, these values will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater scope.
+<img width="182" height="208" alt="image" src="https://github.com/user-attachments/assets/ddf122ea-3d96-4de8-86ce-6b8cd1f5e69e" />
+<img width="184" height="213" alt="image" src="https://github.com/user-attachments/assets/d1ebe39a-4da4-416e-b7e0-2546266370e9" />
+
+left: 3.1 | right: 3.2
+
+Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines, the extreme outliers will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation.
+
+Step 2: Invent the reliability indicator
 
 ### Result: Table Overview
 
