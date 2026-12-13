@@ -106,16 +106,32 @@ For this reason, and for demonstration purposes, the following steps were taken 
    3. Determine the reliability levels by using CASE in SQL;
    4. Dataset is ready for analysis.  
 
-Step 1: Check the extreme outliers:
+**Step 1: Check the extreme outliers**
 
 <img width="182" height="208" alt="image" src="https://github.com/user-attachments/assets/ddf122ea-3d96-4de8-86ce-6b8cd1f5e69e" />
 <img width="184" height="213" alt="image" src="https://github.com/user-attachments/assets/d1ebe39a-4da4-416e-b7e0-2546266370e9" />
 
 left: 3.1 | right: 3.2
 
-Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines, the extreme outliers will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation.
+Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines, the extreme outliers will be categorized based on risk severity. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
 
-Step 2: Invent the reliability indicator
+**Step 2: Invent the reliability indicator**
+
+image 
+
+3.3
+
+The *reliability* column contains the following indicators:
+
+| Value | Indication | Reality Example |
+|-------|------------|-----------------|
+| 9999999999 | Unusually Transaction Candidate (UTC) | money fraud, error |
+| 0 | No-Value Transaction (NVT) | check bank account without withdrawing money |
+| -1 | Invalid Transaction Candidate (ITC) | It is impossible that these are service charges, and besides, such a small amount of money cannot be withdrawn. => invalid |
+| -5000 | Suspicious Transaction Candidate | Its frequency is 722 times within a month, always the same amount. => suspicious |
+| -999999 | UTC | money fraud, error |
+
+Unlike *status*, *reliability* is not binary. Visually, this would allow to compare across reliability categories. 
 
 ### Result: Table Overview
 
