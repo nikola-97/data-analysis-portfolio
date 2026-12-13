@@ -99,12 +99,14 @@ Therefore, it is essential to first understand the dataset's structure and conte
 
 ### How?
 For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
-   1. Check the extreme outliers: Do they appear frequently?
-   2. Create a new column called *risk* as indicator for suspicious transactions;
-   3. Determine the risk severity by using CASE in SQL;
-   4. Dataset is ready for analysis.  
+   1. Check whether NULL values exist;
+   2. Check the extreme outliers: Do they appear frequently?
+   3. Create a new column called *risk* as indicator for suspicious transactions;
+   4. Determine the risk severity by using CASE in SQL;
 
-**Step 1: Check the extreme outliers**
+**Step 1:** NULL values do not exist, except at the bottom of the table, which could be percieved as a placeholder for new rows.
+
+**Step 2: Check the extreme outliers**
 
 <img width="182" height="208" alt="image" src="https://github.com/user-attachments/assets/ddf122ea-3d96-4de8-86ce-6b8cd1f5e69e" />
 <img width="184" height="213" alt="image" src="https://github.com/user-attachments/assets/d1ebe39a-4da4-416e-b7e0-2546266370e9" />
@@ -113,11 +115,7 @@ left: 3.1 | right: 3.2
 
 Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on risk level. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
 
-**Step 2: Invent the reliability indicator**
-
-<img width="566" height="295" alt="image" src="https://github.com/user-attachments/assets/808923c7-7fec-41f4-82f3-2832cf20a060" />
-
-3.3
+**Step 3 & 4: Invent the reliability indicator**
 
 The *risk* column contains the following indicators:
 
@@ -128,12 +126,15 @@ The *risk* column contains the following indicators:
 | -1 | invalid | It is impossible that these are service charges, and besides, such a small amount of money cannot be withdrawn. => invalid |
 | -5000 | suspicious | Its frequency is 722 times within a month, always the same amount. => suspicious |
 | -999999 | unusually | money fraud, error |
+| every other value | no risk | usual transaction amounts |
 
 Unlike *status*, *risk* is not binary. Visually, this would allow to compare status across reliability categories. 
 
 ### Result: Table Overview
 
-image
+<img width="566" height="295" alt="image" src="https://github.com/user-attachments/assets/808923c7-7fec-41f4-82f3-2832cf20a060" />
+
+3.3
 
 ---
 
@@ -159,7 +160,7 @@ And the DataFrame below is the result:
 | SQL | Python |
 |-----|--------|
 | The DISTINCT command did not show all unique values of **card_type** and there was no further investigation. Therefore a card type named as MasterCard existed in the table. | Did not check if there is a time format in Python. Consequently, **trans_time** is being classified as an object. |
-| Added a trans_id column without ordering by date and time first. | Resetting the index before ordering by date and time. Thereafter, the index needed to be reset again. |
+| Added a trans_id column without ordering by date and time first. | Resetting the index before ordering by date and time. Thereafter, the index needed to be reset again. In addition, decisions on handling NULL values and extreme outliers were made after being ready with the *trans_id* column. |
 
 ### Enhancements
 | SQL | Python |
