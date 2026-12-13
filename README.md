@@ -4,7 +4,7 @@ Welcome to my portfolio projects! Here you will find brief summaries of my proje
 
 I will start easy and I will try to make each subsequent project more complex than the previous one.
 
-*Last updated: 12.12.2026*
+*Last updated: 13.12.2026*
 
 ---
 ## Contents
