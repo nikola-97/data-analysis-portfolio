@@ -59,7 +59,7 @@ I will start easy and I will try to make each subsequent project more complex th
 ## Project 2: Iranian Transactions (Data Cleaning)
 
 **Code:**
-* SQL: [ir_transactions_dc.sql](Projects/Codes/ir_transactions_dc.sql)
+* SQL: [ir_transactions_dc.sql]()
 * Python: [iran_trans.ipynb](Projects/Codes/iran_trans.ipynb)
 
 **Description:** This project examines data cleaning procedures using SQL and Python. The dataset was deliberately designed for data cleaning practice and contains common data quality issues, including inconsistent formatting, missing values (NULLs), duplicate records, extreme transaction amount outliers, negative transaction values, and non-unique identifiers.
@@ -71,7 +71,7 @@ I will start easy and I will try to make each subsequent project more complex th
 **Results:** Successfully identified and corrected all major data quality issues using SQL and Python. The final dataset was standardized, free of duplicate records, contained unique identifiers, and was prepared for reliable analysis.
 
 **Project Duration:**
-  * SQL: 4 hours (15.11.2026)
+  * SQL: 4 hours (15.11.2026) + 30 minutes (13.12.2026)
   * Python: 2 hours (19.11.2026)
 
 **More about the Project:** [Project 2](Projects/Project_2.md)
