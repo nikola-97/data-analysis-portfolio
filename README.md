@@ -18,11 +18,11 @@ I will start easy and I will try to make each subsequent project more complex th
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
-    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) 
+    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) (coming soon)
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-    + [Iranian Transactions](#project-4-iranian-transactions-visualizations)
+    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) (coming soon)
 
 * **Machine Learning:**
     + ...
