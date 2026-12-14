@@ -4,7 +4,7 @@ Welcome to my portfolio projects! Here you will find brief summaries of my proje
 
 I will start easy and I will try to make each subsequent project more complex than the previous one.
 
-*Last updated: 13.12.2026*
+*Last updated: 14.12.2026*
 
 ---
 ## Contents
@@ -12,19 +12,17 @@ I will start easy and I will try to make each subsequent project more complex th
 * **Python**
     + [German Credit Data (Data Science)](#project-1-german-credit-data-data-science)
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
-    + Iranian Transactions (Data Science)
  
 * **SQL**
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
-    + Iranian Transactions 
-    + KPI
+    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) 
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-    + Iranian Transactions
+    + [Iranian Transactions](#project-4-iranian-transactions-visualizations)
 
 * **Machine Learning:**
     + ...
@@ -52,7 +50,6 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Related Projects:**
 * using the same dataset: [Project 3](#project-3-german-credit-data-visualizations) 
-* in the same topic (Data Science): Project 4
 
 ---
 
@@ -75,6 +72,9 @@ I will start easy and I will try to make each subsequent project more complex th
   * Python: 2 hours (19.11.2026)
 
 **More about the Project:** [Project 2](Projects/Project_2.md)
+
+**Related Projects:**
+* using the same dataset: [Project 4](#project-4-iranian-transactions-visualizations)
 
 ---
 
@@ -100,27 +100,13 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 4: Iranian Transactions (Data Science)
-
-**Code:**
-
-**Description:**
-
-**Skills:** data analysis, regression, prognose
-
-**Technology:** Python (Pandas, Scipy, Matplotlib)
-
-**Results:**
-
----
-
-## Project 5: Iranian Transactions (Visualizations)
+## Project 4: Iranian Transactions (Visualizations)
 
 **Description:**
 
 **Skills:** data visualization
 
-**Technology:** Tableau, Power-BI
+**Technology:** Power-BI, Tableau
 
 **Results:**
 
