@@ -4,7 +4,7 @@ Welcome to my portfolio projects! Here you will find brief summaries of my proje
 
 I will start easy and I will try to make each subsequent project more complex than the previous one.
 
-*Last updated: 14.12.2026*
+*Last updated: 15.12.2026*
 
 ---
 ## Contents
@@ -18,11 +18,11 @@ I will start easy and I will try to make each subsequent project more complex th
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
-    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) (coming soon)
+    + 
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-    + [Iranian Transactions](#project-4-iranian-transactions-visualizations) (coming soon)
+    + 
 
 * **Machine Learning:**
     + ...
@@ -73,9 +73,6 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **More about the Project:** [Project 2](Projects/Project_2.md)
 
-**Related Projects:**
-* using the same dataset: [Project 4](#project-4-iranian-transactions-visualizations)
-
 ---
 
 ## Project 3: German Credit Data (Visualizations)
@@ -100,7 +97,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 4: Iranian Transactions (Visualizations)
+## Project 4: 
 
 **Description:**
 
