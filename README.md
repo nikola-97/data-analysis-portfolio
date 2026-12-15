@@ -23,7 +23,7 @@ I will start easy and I will try to make each subsequent project more complex th
     + [German Credit Data](#project-3-german-credit-data-visualizations)
 
 * **End-to-End Analysis:**
-    + [Supply Chain](#project-4-supply-chain-analysis)
+    + [Supply Chain](#project-4-supply-chain-analysis) (coming soon)
 
 --- 
 
