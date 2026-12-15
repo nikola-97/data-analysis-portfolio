@@ -64,3 +64,14 @@
 |-------|-------------|-----------|-------------|------------|
 |       |             |           |             |            |
 
+## 5. Analysis & Metrics
+
+### Analytical Approach
+
+### Key Metrics Defined
+
+### Metrics Used
+
+---
+
+## 6. Visualization
