@@ -101,3 +101,13 @@
 ---
 
 ## 9. Author
+
+**Nikola Richev**
+
+Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
+
+- 🔗 You can find me on [LinkedIn](www.linkedin.com/in/nikola-richev-1347a6443)
+
+---
+
+*Last updated: 15.12.2026*
