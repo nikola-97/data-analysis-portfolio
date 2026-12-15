@@ -107,5 +107,6 @@ I will start easy and I will try to make each subsequent project more complex th
 **Results:**
 
 **Project Statistics:**
+    * Data Cleaning: x hours (15.12.)
 
 **More about the Project:**
