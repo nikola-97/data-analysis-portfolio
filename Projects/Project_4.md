@@ -24,8 +24,8 @@
 5. [Analysis & Metrics](#5-analysis--metrics)
 6. [Visualization](#6-visualization)
 7. [Key Insights](#7-key-insights)
-9. [Limitations & Enhancements](#9-limitations--enhancements)
-10. [Author](#10-author)
+8. [Limitations & Enhancements](#8-limitations--enhancements)
+9. [Author](#9-author)
 ---
 
 ## 1. Objectives
@@ -75,3 +75,29 @@
 ---
 
 ## 6. Visualization
+
+### Power BI
+
+### Forecast
+
+---
+
+## 7. Key Insights
+
+**Insight 1:** Financial factors are stronger indicators for credit risk assessment.
+
+**Insight 2:** Shifting classification tresholds supports the decision-making under uncertainty.
+
+**Further Insights:**
+
+---
+
+## 8. Limitations & Enhancements
+
+### Limitations
+
+### Enhancements
+
+---
+
+## 9. Author
