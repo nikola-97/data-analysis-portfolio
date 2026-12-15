@@ -18,14 +18,13 @@ I will start easy and I will try to make each subsequent project more complex th
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations) 
-    + 
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-    + 
 
-* **Machine Learning:**
-    + ...
+* **End-to-End Analysis:**
+    + [Supply Chain](#project-4-supply-chain-analysis)
+
 --- 
 
 ## Project 1: German Credit Data (Data Science)
@@ -97,13 +96,13 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Project 4: 
+## Project 4: Supply Chain Analysis
 
 **Description:**
 
-**Skills:** data visualization
+**Skills:** data cleaning, data analysis, joins, visualization, forecast
 
-**Technology:** Power-BI, Tableau
+**Technology:** MySQL, Power-BI, Python (Pandas)
 
 **Results:**
 
