@@ -16,3 +16,14 @@
 ---
 
 ## Table of Contents
+
+1. [Objectives](#1-objectives)
+2. [Tools](#2-tools)
+3. [Data Workflow](#3-data-workflow)
+4. [Data Model & Schema](#4-data-model--schema)
+5. [Analysis & Metrics](#5-analysis--metrics)
+6. [Visualization](#6-visualization)
+7. [Key Insights](#7-key-insights)
+9. [Limitations & Enhancements](#9-limitations--enhancements)
+10. [Author](#10-author)
+---
