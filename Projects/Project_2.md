@@ -31,11 +31,8 @@
    2. NULL values
    3. Duplicate transactions
    4. Non-unique ID field
-   5. (Extreme outliers)
-   6. (Negative transaction values)
-
-**Notice:** The points in parentheses are specific to the context due to the value of the Iranian Rial currency. Extreme outliers and negative transaction values therefore are not subjects of the data cleaning process.
-
+   5. Extreme outliers
+   6. Negative transaction values
 
 ### Data Model & Schema
 
@@ -98,7 +95,7 @@ A NULL value may be replaced with 0 in numerical columns if zero is a meaningful
 Therefore, it is essential to first understand the dataset's structure and context so that these specific values ​​can be properly corrected. These decisions are crucial because they determine the quality of the statistical analysis. The statistical analysis, in turn, provides results that inform future decisions. 
 
 ### How?
-For this reason, and for demonstration purposes, the following steps were taken to make data analysis in Project 4 more interesting:
+For this reason, and for demonstration purposes, the following steps were taken:
    1. Check whether NULL values exist;
    2. Check the extreme outliers: Do they appear frequently?
    3. Create a new column called *risk* as indicator for suspicious transactions;
@@ -113,7 +110,7 @@ For this reason, and for demonstration purposes, the following steps were taken 
 
 left: 3.1 | right: 3.2
 
-Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on risk level. By doing so, future visualizations will help to understand the dataset in a greater detail, facilitating more space for argumentation. 
+Important decisions have to be made regarding the structure of the dataset. Because the dataset is used only for demonstration and the data cleaning process does not rely on specific guidelines (such as working place reglements), the extreme outliers will be categorized based on risk level. 
 
 **Step 3 & 4: Invent the reliability indicator**
 
@@ -128,7 +125,7 @@ The *risk* column contains the following indicators:
 | -999999 | unusually | money fraud, error |
 | every other value | no risk | usual transaction amounts |
 
-Unlike *status*, *risk* is not binary. Visually, this would allow to compare status across reliability categories. 
+Unlike *status*, *risk* is not binary. 
 
 ### Result: Table Overview
 
@@ -179,4 +176,4 @@ Currently looking for a job as (Junior) Data Analyst/Scientist (Consultant).
 
 ---
 
-*Last updated: 13.12.2026*
+*Last updated: 15.12.2026*
