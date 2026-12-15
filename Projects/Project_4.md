@@ -46,3 +46,21 @@
 | Visualization | Power BI, matplotlib |
 
 ---
+
+## 3. Data Workflow
+
+1. **Source:** Kaggle, [Supply Chain Dataset](https://www.kaggle.com/datasets/nadhirmazariboufares/supply-chain-dataset?resource=download)
+2. **Cleaning:** 
+3. **Analysis:** 
+4. **Output:** 
+
+---
+
+## 4. Data Model & Schema
+
+### Columns Overview
+
+| Index | Column Name | Data Type | Description | Categories |
+|-------|-------------|-----------|-------------|------------|
+|       |             |           |             |            |
+
