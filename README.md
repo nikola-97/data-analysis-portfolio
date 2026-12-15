@@ -17,13 +17,11 @@ I will start easy and I will try to make each subsequent project more complex th
     + [Iranian Transactions (Data Cleaning)](#project-2-iranian-transactions-data-cleaning)
  
 * **Power-BI**
-    + [German Credit Data](#project-3-german-credit-data-visualizations) 
+    + [German Credit Data](#project-3-german-credit-data-visualizations)
+    + [Supply Chain](#project-4-supply-chain-analysis) (coming soon)
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-
-* **End-to-End Analysis:**
-    + [Supply Chain](#project-4-supply-chain-analysis) (coming soon)
 
 --- 
 
@@ -100,13 +98,13 @@ I will start easy and I will try to make each subsequent project more complex th
 
 **Description:**
 
-**Skills:** data cleaning, data analysis, joins, visualization, forecast
+**Skills:** data analysis, joins, visualization, forecast
 
-**Technology:** MySQL, Power-BI, Python (Pandas)
+**Technology:** Power-BI, Python (Pandas)
 
 **Results:**
 
 **Project Statistics:**
-    * Data Cleaning: x hours (15.12.)
+    * Data Analysis: x hours (15.12.)
 
 **More about the Project:**
