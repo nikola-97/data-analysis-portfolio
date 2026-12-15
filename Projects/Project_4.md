@@ -27,3 +27,22 @@
 9. [Limitations & Enhancements](#9-limitations--enhancements)
 10. [Author](#10-author)
 ---
+
+## 1. Objectives
+
+- **Primary Objective:** 
+- **Secondary Objective 1:** 
+- **Secondary Objective 2:** 
+
+---
+
+## 2. Tools
+
+| Category | Tool(s) Used |
+|----------|-------------|
+| Data Storage | CSV |
+| Data Processing | SQL, Pandas, PowerQuery |
+| Analysis | pandas, statsmodels |
+| Visualization | Power BI, matplotlib |
+
+---
