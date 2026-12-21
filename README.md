@@ -117,8 +117,20 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ### Microsoft Power BI
 
-* [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1)
+* [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
+
+* [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
+
+* [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
+
+### Python 
+
+* [Fundamentals]
 
 *
+
+### SQLite
+
+* [Fundamentals]
 
 *
