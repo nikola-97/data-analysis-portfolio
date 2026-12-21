@@ -123,14 +123,24 @@ I will start easy and I will try to make each subsequent project more complex th
 
 * [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
 
-### Python 
+### Data Science 
+
+#### Python 
 
 * [Fundamentals]
 
-*
+* [Logic & Flow]
 
-### SQLite
+#### SQLite
 
 * [Fundamentals]
 
-*
+* [Beyond the Basics]
+
+#### Data & Plots
+
+#### Statistics for Machine Learning 
+
+#### Unsupervised Learning 
+
+#### Supervised Learning 
