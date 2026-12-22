@@ -115,32 +115,26 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ## Certifications of Completion 
 
-### Microsoft Power BI
+* Microsoft Power BI
 
-* [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
-
-* [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
-
-* [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
+    + [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
+    +  [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
+    +   [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
 
 ### Data Science 
 
-#### Python 
+* Python
+    + [Fundamentals]
+    + [Logic & Flow]
 
-* [Fundamentals]
+* SQLite
+    + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
+    + [Beyond the Basics]
 
-* [Logic & Flow]
+* Data & Plots
 
-#### SQLite
+* Statistics for Machine Learning 
 
-* [Fundamentals]
+* Supervised Learning 
 
-* [Beyond the Basics]
-
-#### Data & Plots
-
-#### Statistics for Machine Learning 
-
-#### Supervised Learning 
-
-#### Unsupervised Learning 
+* Unsupervised Learning 
