@@ -124,7 +124,7 @@ I will start easy and I will try to make each subsequent project more complex th
 ### Data Science 
 
 * Python
-    + [Fundamentals]
+    + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
     + [Logic & Flow]
 
 * SQLite
