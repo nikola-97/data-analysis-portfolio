@@ -107,7 +107,7 @@ I will start easy and I will try to make each subsequent project more complex th
 **Results:**
 
 **Project Statistics:**
-    * Data Analysis: x hours (15.12.)
+    * Data Analysis: x hours
 
 **More about the Project:**
 
