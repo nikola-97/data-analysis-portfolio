@@ -125,11 +125,11 @@ I will start easy and I will try to make each subsequent project more complex th
 
 * Python
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
-    + [Logic & Flow]
+    + [Logic & Flow] (in process)
 
 * SQLite
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
-    + [Beyond the Basics]
+    + [Beyond the Basics](https://coddy.tech/certifications/xi0XJB-sqlite-PcA4IJ) | Issued 23.12.2026
 
 * Data & Plots
 
