@@ -115,13 +115,12 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ## Certifications of Completion 
 
-* Microsoft Power BI
+### Data Analysis and Data Science
 
+* Microsoft Power BI
     + [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
     +  [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
     +   [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
-
-### Data Science 
 
 * Python
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
@@ -137,4 +136,6 @@ I will start easy and I will try to make each subsequent project more complex th
 
 * Supervised Learning 
 
-* Unsupervised Learning 
+* Unsupervised Learning
+
+**Data Science Certificate:**
