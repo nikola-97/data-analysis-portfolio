@@ -4,7 +4,7 @@ Welcome to my portfolio projects! Here you will find brief summaries of my proje
 
 I will start easy and I will try to make each subsequent project more complex than the previous one.
 
-*Last updated: 23.12.2026*
+*Last updated: 24.12.2026*
 
 ---
 ## Contents
@@ -124,13 +124,13 @@ I will start easy and I will try to make each subsequent project more complex th
 
 * Python
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
-    + [Logic & Flow] (in process)
+    + [Logic & Flow](https://coddy.tech/certifications/xi0XJB-python-C8r1xh) | Issued 24.12.2026
 
 * SQLite
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
     + [Beyond the Basics](https://coddy.tech/certifications/xi0XJB-sqlite-PcA4IJ) | Issued 23.12.2026
 
-* Data & Plots
+* Data & Plots (in process)
 
 * Statistics for Machine Learning 
 
