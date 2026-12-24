@@ -4,6 +4,8 @@ Welcome to my portfolio projects! Here you will find brief summaries of my proje
 
 I will start easy and I will try to make each subsequent project more complex than the previous one.
 
+View my [Certificates](#certificates)
+
 *Last updated: 24.12.2026*
 
 ---
@@ -22,8 +24,6 @@ I will start easy and I will try to make each subsequent project more complex th
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-
-* [Certifications of Completion](#certifications-of-completion)
 
 --- 
 
@@ -113,7 +113,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 ---
 
-## Certifications of Completion 
+## Certificates 
 
 ### Data Analysis and Data Science
 
