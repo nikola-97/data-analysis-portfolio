@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 View my [Certificates](#certificates)
 
-*Last updated: 24.12.2026*
+*Last updated: 25.12.2026*
 
 ---
 ## Contents
@@ -130,9 +130,9 @@ View my [Certificates](#certificates)
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
     + [Beyond the Basics](https://coddy.tech/certifications/xi0XJB-sqlite-PcA4IJ) | Issued 23.12.2026
 
-* Data & Plots (in process)
+* [Introduction to Machine Learning: Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued: 25.12.2026
 
-* Statistics for Machine Learning 
+* Statistics for Machine Learning (in process)
 
 * Supervised Learning 
 
