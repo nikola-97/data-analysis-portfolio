@@ -130,12 +130,10 @@ View my [Certificates](#certificates)
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
     + [Beyond the Basics](https://coddy.tech/certifications/xi0XJB-sqlite-PcA4IJ) | Issued 23.12.2026
 
-* [Introduction to Machine Learning: Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued: 25.12.2026
-
-* Statistics for Machine Learning (in process)
-
-* Supervised Learning 
-
-* Unsupervised Learning
+* Machine Learning
+    + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued: 25.12.2026
+    + Statistics for Machine Learning (in process)
+    + Supervised Learning 
+    + Unsupervised Learning
 
 **Data Science Certificate:**
