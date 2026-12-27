@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 View my [Certificates](#certificates)
 
-*Last updated: 25.12.2026*
+*Last updated: 27.12.2026*
 
 ---
 ## Contents
@@ -20,7 +20,6 @@ View my [Certificates](#certificates)
  
 * **Power-BI**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
-    + [Supply Chain](#project-4-supply-chain-analysis) (coming soon)
 
 * **Tableau**
     + [German Credit Data](#project-3-german-credit-data-visualizations)
@@ -96,18 +95,16 @@ View my [Certificates](#certificates)
 
 ---
 
-## Project 4: Supply Chain Analysis
+## Project 4: 
 
 **Description:**
 
-**Skills:** data analysis, joins, visualization, forecast
+**Skills:** 
 
-**Technology:** Power-BI, Python (Pandas)
-
+**Technology:** 
 **Results:**
 
 **Project Statistics:**
-    * Data Analysis: x hours
 
 **More about the Project:**
 
@@ -132,8 +129,8 @@ View my [Certificates](#certificates)
 
 * Machine Learning
     + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued: 25.12.2026
-    + Statistics for Machine Learning (in process)
-    + Supervised Learning 
+    + [Statistics for Machine Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-H964Gx) | Issued 27.12.2026
+    + Supervised Learning (in process)
     + Unsupervised Learning
 
 **Data Science Certificate:**
