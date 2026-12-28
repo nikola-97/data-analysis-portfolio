@@ -128,7 +128,7 @@ View my [Certificates](#certificates)
     + [Logic & Flow](https://coddy.tech/certifications/xi0XJB-python-C8r1xh) | Issued 24.12.2026
 
 * Machine Learning
-    + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued: 25.12.2026
+    + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued 25.12.2026
     + [Statistics for Machine Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-H964Gx) | Issued 27.12.2026
     + [Supervised Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-faJTgV) | Issued 28.12.2026
     + [Unsupervised Learning] (in process)
