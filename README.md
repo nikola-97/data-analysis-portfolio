@@ -133,4 +133,4 @@ View my [Certificates](#certificates)
     + [Supervised Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-faJTgV) | Issued 28.12.2026
     + [Unsupervised Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-0MPAWW) | Issued 29.12.2026
 
-[**Data Science Certificate:**](https://coddy.tech/certifications/xi0XJB-path-data_science) | Issued 29.12.2026
+[**Data Science Certificate**](https://coddy.tech/certifications/xi0XJB-path-data_science) | Issued 29.12.2026
