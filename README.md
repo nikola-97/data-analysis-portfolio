@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 View my [Certificates](#certificates)
 
-*Last updated: 28.12.2026*
+*Last updated: 29.12.2026*
 
 ---
 ## Contents
@@ -131,6 +131,6 @@ View my [Certificates](#certificates)
     + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued 25.12.2026
     + [Statistics for Machine Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-H964Gx) | Issued 27.12.2026
     + [Supervised Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-faJTgV) | Issued 28.12.2026
-    + [Unsupervised Learning] (in process)
+    + [Unsupervised Learning](https://coddy.tech/certifications/xi0XJB-machine_learning-0MPAWW) | Issued 29.12.2026
 
-**Data Science Certificate:**
+[**Data Science Certificate:**](https://coddy.tech/certifications/xi0XJB-path-data_science) | Issued 29.12.2026
