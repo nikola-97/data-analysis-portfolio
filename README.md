@@ -121,7 +121,7 @@ All courses are specifically geared toward a corporate environment, featuring ex
 * Spreadsheets & Excel
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-excel-RJobxc) | Issued 30.12.2026
     + [Formulas & Data Analysis](https://coddy.tech/certifications/xi0XJB-excel-exc2_3) | Issued 30.12.2026
-    + Advanced Excel
+    + [Advanced Excel](https://coddy.tech/certifications/xi0XJB-excel-exc3_f) | Issued 30.12.2026
 
 * Microsoft Power BI
     + [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
