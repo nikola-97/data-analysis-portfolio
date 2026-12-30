@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 View my [Certificates](#certificates)
 
-*Last updated: 29.12.2026*
+*Last updated: 30.12.2026*
 
 ---
 ## Contents
@@ -112,7 +112,11 @@ View my [Certificates](#certificates)
 
 ## Certificates 
 
-### Data Analysis and Data Science
+### Data Science and Data Analysis
+
+To confirm and refresh my knowledge and skills, I have decided to complete some courses.
+
+All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and banking. 
 
 * Microsoft Power BI
     + [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
