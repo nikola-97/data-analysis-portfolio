@@ -114,7 +114,7 @@ View my [Certificates](#certificates)
 
 ### Data Science and Data Analysis
 
-To confirm and refresh my knowledge and skills, I have decided to complete some courses.
+To confirm and refresh my knowledge and hands-on skills, I have decided to complete some courses.
 
 All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and banking. 
 
