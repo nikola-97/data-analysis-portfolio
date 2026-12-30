@@ -118,6 +118,11 @@ To confirm and refresh my knowledge and skills, I have decided to complete some 
 
 All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and banking. 
 
+* Spreadsheets & Excel
+    + Fundamentals
+    + Formulas & Data Analysis
+    + Advanced Excel
+
 * Microsoft Power BI
     + [Power BI: Basics](https://coddy.tech/certifications/xi0XJB-power_bi-RP4bx1) | Issued 15.12.2026
     +  [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
