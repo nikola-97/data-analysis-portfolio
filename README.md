@@ -119,7 +119,7 @@ To confirm and refresh my knowledge and skills, I have decided to complete some 
 All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and banking. 
 
 * Spreadsheets & Excel
-    + Fundamentals
+    + [Fundamentals](https://coddy.tech/certifications/xi0XJB-excel-RJobxc) | Issued 30.12.2026
     + Formulas & Data Analysis
     + Advanced Excel
 
