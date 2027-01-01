@@ -6,7 +6,7 @@ I will start easy and I will try to make each subsequent project more complex th
 
 View my [Certificates](#certificates)
 
-*Last updated: 31.12.2026*
+*Last updated: 01.01.2027*
 
 ---
 ## Contents
@@ -128,6 +128,11 @@ All courses are specifically geared toward a corporate environment, featuring ex
     +  [Power BI: DAX with CALCULATE](https://coddy.tech/certifications/xi0XJB-power_bi-THGA8Q) | Issued 17.12.2026
     +   [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
 
+* R, when a job asks for it
+    + Fundamentals (in process)
+    + Logic & Flow
+    + Object Oriented Programming
+
 * SQLite
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-sqlite-oRigJZ) | Issued 22.12.2026
     + [Beyond the Basics](https://coddy.tech/certifications/xi0XJB-sqlite-PcA4IJ) | Issued 23.12.2026
@@ -136,7 +141,7 @@ All courses are specifically geared toward a corporate environment, featuring ex
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
     + [Logic & Flow](https://coddy.tech/certifications/xi0XJB-python-C8r1xh) | Issued 24.12.2026
     + [Pandas Analytics](https://coddy.tech/certifications/xi0XJB-8cFuqK) | Issued 31.12.2026
-    + The following skills about "extracting data" are part of the Data Analysis path:
+    + The following skills on "extracting data" are part of the Data Analysis path:
         + JSON
         + APIs
         + Handling Files
