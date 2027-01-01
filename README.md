@@ -141,10 +141,6 @@ All courses are specifically geared toward a corporate environment, featuring ex
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-python-ZP9neU) | Issued 22.12.2026
     + [Logic & Flow](https://coddy.tech/certifications/xi0XJB-python-C8r1xh) | Issued 24.12.2026
     + [Pandas Analytics](https://coddy.tech/certifications/xi0XJB-8cFuqK) | Issued 31.12.2026
-    + The following skills on "extracting data" are part of the Data Analysis path:
-        + JSON
-        + APIs
-        + Handling Files
 
 * Machine Learning
     + [Data & Plots](https://coddy.tech/certifications/xi0XJB-machine_learning-HW46bC) | Issued 25.12.2026
