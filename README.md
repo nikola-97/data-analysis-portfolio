@@ -95,13 +95,16 @@ View my [Certificates](#certificates)
 
 ---
 
-## Project 4: 
+## Project 4: SQL (Explorative Data Analysis)
+
+**Code:**
 
 **Description:**
 
-**Skills:** 
+**Skills:** SQLite
 
-**Technology:** 
+**Technology:** MySQL
+
 **Results:**
 
 **Project Statistics:**
@@ -116,7 +119,7 @@ View my [Certificates](#certificates)
 
 To confirm and refresh my knowledge and hands-on skills, I have decided to complete some courses.
 
-All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and banking. 
+All courses are specifically geared toward a corporate environment, featuring examples from business administration, finance, and fraud practices in the context of banks. 
 
 * Spreadsheets & Excel
     + [Fundamentals](https://coddy.tech/certifications/xi0XJB-excel-RJobxc) | Issued 30.12.2026
@@ -129,7 +132,7 @@ All courses are specifically geared toward a corporate environment, featuring ex
     +   [Power BI: Time Intelligence](https://coddy.tech/certifications/xi0XJB-power_bi-AObye8) | Issued 18.12.2026
 
 * R, when a job asks for it
-    + Fundamentals (in process)
+    + [Fundamentals](https://coddy.tech/certifications/xi0XJB-r-sE8nD1) | Issued 01.01.2027
     + Logic & Flow
     + Object Oriented Programming
 
